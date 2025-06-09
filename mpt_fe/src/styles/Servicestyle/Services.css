@@ -42,12 +42,12 @@ h2{
 .problemmain-content h3{
      text-align: center;
   margin: 0  0  10px;
-  color: #1a9c4b;
+  color: #00A100;
 }
 .problemmain-content p{
   text-align: justify;
     margin: 0 0  10px;
-  color: #1d1c4c;
+  color: #0F143B;
   
 }
 
@@ -57,7 +57,7 @@ h2{
 }*/
 .problemmain-content ul li{
   margin-left: 10px;
-  color:#1d1c4c;
+  color:#0F143B;
   
 }
 
@@ -76,7 +76,7 @@ background-color: #00A100;
 }
 .service-para{
   text-align: center;
-  color: #1d1c4c;
+  color: #0F143B;
   font-weight: 300;
   margin-bottom: 20px;
 }

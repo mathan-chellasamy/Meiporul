@@ -56,11 +56,11 @@ h2{
 .solution-content h3{
      text-align: center;
   margin: 0  0  10px;
-  color: #1a9c4b;
+  color: #00A100;
 }
 .solution-content p{
     margin: 0 0  10px;
-  color: #1d1c4c;
+  color:#0F143B;
 }
 span{
     color: #050536;
@@ -69,7 +69,7 @@ button{
     display: block;
     margin: 0 auto;
     padding: 10px 20px;
-    background-color: #151a63;
+    background-color: #0F143B;
     color: white;
     border: none;
     border-radius: 5px;

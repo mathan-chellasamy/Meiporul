@@ -1,9 +1,9 @@
 import React from 'react';
 import '../../styles/Homestyle/Home.css';
-import devicon from '../../assets/s1.png';
-import branding from '../../assets/s2.png';
-import design from '../../assets/s4.png';
-import marketing from '../../assets/s5.png';
+import devicon from '../../assets/developement.png';
+import branding from '../../assets/brand.png';
+import design from '../../assets/design.png';
+import marketing from '../../assets/marketing.png';
 import home from '../../assets/home1.jpg';
 import Footer from '../../utils/Footer/Footer';
 function Home() {
