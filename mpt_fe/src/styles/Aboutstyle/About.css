@@ -15,7 +15,7 @@
 
 h2 {
     text-align: center;
-    color: #3800a1;
+    color: #00A100;
     margin: 40px;
 }
 
@@ -29,7 +29,7 @@ h2 {
 
 .about-card {
     
-    border: 2px solid #56558B;
+    border: 2px solid #0F143B;
     border-radius: 10px;
     width: 350px;
     padding: 20px;
@@ -55,7 +55,7 @@ h2 {
 }
 
 .about-card p {
-    color: #56558B;
+    color: #0F143B;
     font-size: 16px;
    
 }
@@ -64,7 +64,7 @@ h2 {
     height: auto;
 }
 .values img {
-    width: 150px;
+    width: 130px;
     height: auto;
     margin-bottom: 10px;
     margin-top: 20px;
@@ -76,7 +76,7 @@ h2 {
     width: 90%;
     margin: 0 auto;
     text-align: justify;
-    color: #56558B;
+    color: #0F143B;
     font-size: 16px;
     line-height: 1.5;
 }
@@ -85,6 +85,7 @@ h2 {
     text-indent: 20px;
     text-align: justify;
     margin-bottom: 20px;
+    line-height: 1.5;
 }
 
 @media (max-width: 768px) {

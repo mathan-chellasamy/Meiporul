@@ -29,7 +29,7 @@ h2{
     flex-wrap: wrap;
     align-items: center;
     padding: 20px;
-    border: 1px solid #56558B;
+    border: 1px solid #0F143B;
     border-radius: 10px;
 }
 .product-image{
@@ -63,7 +63,7 @@ span{
 .span-pro{
     text-align: start;
     font-weight: bolder;
-    color: #0e0d47;
+    color: #0F143B;
 }
 
 /*.more{

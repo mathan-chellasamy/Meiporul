@@ -26,7 +26,7 @@ h2{
 .student-grid{
     width: calc(50% - 10px); 
       min-width: 400px;
-      border: 2px solid #56578C;
+      border: 2px solid #0F143B;
       border-radius: 8px;
       padding: 20px;
       
@@ -53,7 +53,7 @@ h2{
     text-align: center;
 }
 .student-content p{
-    color: #56578C;
+    color: #0F143B;
 }
 .more{
      display: block;
@@ -61,7 +61,7 @@ h2{
     padding: 10px  20px;
     margin: 20px auto 0;
     color: white;
-    background-color: #56558B;
+    background-color: #0F143B;
     text-decoration: none;
     border: none;
     border-radius: 5px;

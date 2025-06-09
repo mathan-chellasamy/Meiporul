@@ -1,6 +1,8 @@
 import React from 'react';
 import productlogo from '../../assets/products1.jpg';
-import product123 from '../../assets/product123.png';
+import product123 from '../../assets/smartai.png';
+import product124 from '../../assets/devotional.png';
+import product125 from '../../assets/product123.png';
 import '../../styles/Productstyle/Products.css';
 import Footer from '../../utils/Footer/Footer';
 function Products() {
@@ -24,7 +26,7 @@ function Products() {
 
         <div className='product-card'>
           <div className='product-image'>
-            <img src={product123} alt='product2' />
+            <img src={product124} alt='product2' />
           </div>
           <div className='product-detail'>
             <h3 className='product-title'> PRODUCT 2 </h3>
@@ -34,7 +36,7 @@ function Products() {
 
         <div className='product-card'>
           <div className='product-image'>
-            <img src={product123} alt='product1' />
+            <img src={product125} alt='product1' />
           </div>
           <div className='product-detail'>
             <h3 className='product-title'> PRODUCT 3 </h3>
