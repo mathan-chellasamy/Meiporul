@@ -40,7 +40,7 @@ function Products() {
           </div>
           <div className='product-detail'>
             <h3 className='product-title'> PRODUCT 3 </h3>
-            <p className='span-pro'>DigitalWin
+            <p className='span-pro'>DigitalTwin
             </p>
           </div>
         </div>

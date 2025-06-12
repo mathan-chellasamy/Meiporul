@@ -10,12 +10,12 @@
     width: 100%;
     height: auto;
     object-fit: cover;
-    margin-top: 55px;
+    margin-top: 50px;
 }
 
 h2 {
     text-align: center;
-    color: #00A100;
+    color: #475847;
     margin: 40px;
 }
 
@@ -50,7 +50,7 @@ h2 {
 }
 
 .about-card h3 {
-    color: #00A100;
+    color: #475847;
     margin-bottom: 10px;
 }
 

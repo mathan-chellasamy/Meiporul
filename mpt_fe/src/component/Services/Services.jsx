@@ -1,8 +1,8 @@
 import React from 'react'
-import devicon from '../../assets/s1.png';
-import branding from '../../assets/s2.png';
-import design from '../../assets/s4.png';
-import marketing from '../../assets/s5.png';
+import devicon from '../../assets/developement.png';
+import branding from '../../assets/brand.png';
+import design from '../../assets/design.png';
+import marketing from '../../assets/marketing.png';
 import service from '../../assets/services1.jpg';
 import '../../styles/Servicestyle/Services.css';
 import Footer from '../../utils/Footer/Footer';
@@ -40,7 +40,7 @@ function Services() {
 
             <div className='problemmain-container'>
                 <div className='problemmain-image'>
-                    <img src={branding} className='image2' alt='branding' />
+                    <img src={branding} className='image1' alt='branding' />
                 </div>
                 <div className='problemmain-content'>
                     <h3>BRANDING</h3>
@@ -60,7 +60,7 @@ function Services() {
 
             <div className='problemmain-container'>
                 <div className='problemmain-image'>
-                    <img src={design} className='image3' alt='design' />
+                    <img src={design} className='image1' alt='design' />
                 </div>
                 <div className='problemmain-content'>
                     <h3>DESIGN</h3>
@@ -80,7 +80,7 @@ function Services() {
 
             <div className='problemmain-container'>
                 <div className='problemmain-image'>
-                    <img src={marketing} className='image4' alt='marketing' />
+                    <img src={marketing} className='image1' alt='marketing' />
                 </div>
                 <div className='problemmain-content'>
                     <h3>MARKETING</h3>

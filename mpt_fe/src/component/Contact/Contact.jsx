@@ -1,6 +1,6 @@
 import React from 'react';
-import email from '../../assets/email.png';
-import website from '../../assets/website.png';
+import email from '../../assets/mail.jpg';
+import website from '../../assets/websites.jpg';
 import office from '../../assets/office.png';
 import contact from '../../assets/contacts.jpg';
 import '../../styles/Contactstyle/Contact.css';

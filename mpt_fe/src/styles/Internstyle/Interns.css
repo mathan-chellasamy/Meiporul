@@ -1,5 +1,5 @@
 h2{
-    color: #00A100;
+    color: #475847;
     margin-bottom: 40px;
 }
 .studentimage-container{
@@ -48,7 +48,7 @@ h2{
     flex: 1;
 }
 .student-content h3{
-    color: #00A100;
+    color: #475847;
     margin-bottom: 8px;
     text-align: center;
 }

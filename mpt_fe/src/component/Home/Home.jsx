@@ -10,11 +10,11 @@ function Home() {
   return (
     <div>
       <div className='image-container'>
-        <div className='overlay'>
+       
         <img src={home} className='home' alt="home" />
-        </div>
+       
         <div className='text'>MEIPORUL </div>
-        <div className='text1'>TECHNOLOGY </div>
+        <div className='text1'>TECHNOLOGIES </div>
       </div>
       <section className="services-home">
     <div className="service-container">
