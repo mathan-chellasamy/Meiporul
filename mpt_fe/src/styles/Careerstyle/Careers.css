@@ -1,0 +1,45 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'inter', 'san-sriff';
+
+}
+.career{
+    
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    margin-top: 50px;
+    opacity: 0.9;
+   
+}
+
+.career-container{
+    width: 100%;
+    max-width: 1300px;
+    margin-left: 40px;
+    padding: 10px 20px;
+    
+    
+}
+h2{
+    
+    color: #475847;
+    text-align: center;
+}
+.career-container p{
+    
+    margin-bottom: 20px;
+    color: #0F143B;
+    line-height: 1.5;
+    text-align: justify ;
+}
+strong{
+    margin-left: 30px;
+}
+@media (max-width: 1200px) {
+      p {
+        text-align: center;
+        margin-right: 50px;
+      }
+    }
