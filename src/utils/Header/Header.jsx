@@ -9,7 +9,7 @@ import { useRef } from 'react';
 import { NavLink } from 'react-router-dom';
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-
+import {Link} from 'react-router-dom';
 function Header() {
   const navMenuRef = useRef(null);
   const location = useLocation();
@@ -56,7 +56,7 @@ function Header() {
           <li><NavLink to="/Careers" className={({ isActive }) => isActive ? 'active' : ''}>Careers</NavLink></li>
           <li><NavLink to="/Interns" className={({ isActive }) => isActive ? 'active' : ''}>Interns</NavLink></li>
           <li><NavLink to="/Contact" className={({ isActive }) => isActive ? 'active' : ''}>Contact</NavLink></li>
-          <a href="#" className="login-btn">login</a>
+          <Link to="/login" className="login-btn">login</Link>
         </nav>
         <div className="hamburger" id="hamburger" onClick={handleHamburgerClick}>&#9776;</div>
       </div>
