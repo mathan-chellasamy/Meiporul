@@ -28,6 +28,8 @@ h2{
     padding: 20px;
     text-align: center;
     transition: transform 0.3s;
+    height: 500px;
+    margin: auto;
 }
 .contact-card:hover{
     transform: translateY(-5px);
@@ -61,6 +63,6 @@ h2{
 @media (max-width: 480px) {
     
     .contact-card {
-        width: 100%;
+        width: 85%;
     }
 }

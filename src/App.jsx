@@ -11,6 +11,9 @@ import Interns from './component/Interns/Interns';
 import Contact from '././component/Contact/Contact';
 import Services from '././component/Services/Services';
 import Moresolution from '././component/moresolution/moresolution' 
+import Positions from './component/Positions/Positions';
+
+
 function App() {
   return (
     <>
@@ -27,6 +30,7 @@ function App() {
           <Route path="/careers" element={<Careers />} />
           <Route path="/interns" element={<Interns />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/positions" element={<Positions/>}/>
            
         </Routes>
       </Router>

@@ -11,14 +11,15 @@ function Contact() {
             <div><div className='contactimage-container'>
                 <img src={contact} className='contact' alt="contact" />
             </div>
-                <h2>CONATCT</h2>
+                <h2>CONTACT US</h2>
                 <div className='contact-container'>
                     <div className='contact-card'>
                         <img src={email} alt="Mission" />
                         <h3>E-MAIL</h3>
                         <p>Official communication and support for business inquiries, technical support, or product information, please contact us at:</p>
                         <br></br>
-                        <a href="mailto:techmeiporul@gmail.com">techmeiporul@gmail.com</a>
+                        <p style={{textAlign:"center",color:"#6f1d1b"}}>Drop Your Resume here</p>
+                        <a href="mailto:techmeiporul@gmail.com" style={{textDecoration:"none"}}>techmeiporul@gmail.com</a>
 
                     </div>
 
