@@ -99,6 +99,7 @@ h2 {
 @media (max-width: 480px) {
 
     .about-card {
-        width: 100%;
+        width: 90%;
+        text-align: center;
     }
 }

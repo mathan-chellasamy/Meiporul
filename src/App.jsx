@@ -10,11 +10,17 @@ import Careers from '././component/Careers/Careers';
 import Interns from './component/Interns/Interns';
 import Contact from '././component/Contact/Contact';
 import Services from '././component/Services/Services';
-import Moresolution from '././component/moresolution/moresolution' 
+import Moresolution from '././component/moresolution/moresolution'
+import Positions from './component/Positions/Positions';
+import Login from './component/login/Login';
+import Signup from './component/Signup/Signup';  
+
+
+
 function App() {
   return (
     <>
-    <Router>
+      <Router>
         <Header />
         <Routes>
           <Route path="/" element={<Home />} />
@@ -27,8 +33,11 @@ function App() {
           <Route path="/careers" element={<Careers />} />
           <Route path="/interns" element={<Interns />} />
           <Route path="/contact" element={<Contact />} />
-           
+          <Route path="/positions" element={<Positions />} />
+          <Route path='/login' element={<Login />} />
+          <Route path='/signup' element={<Signup/>}/>
         </Routes>
+
       </Router>
       {/* <Header /> */}
       {/* <Home />

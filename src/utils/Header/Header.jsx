@@ -9,7 +9,7 @@ import { useRef } from 'react';
 import { NavLink } from 'react-router-dom';
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-
+import {Link} from 'react-router-dom';
 function Header() {
   const navMenuRef = useRef(null);
   const location = useLocation();
@@ -47,16 +47,16 @@ function Header() {
           <img src={logo} alt="logo" />
         </div>
         <nav className="nav-menu" id="navMenu" ref={navMenuRef}>
-          
+
           <li><NavLink to="/home" end className={({ isActive }) => isActive ? 'active' : ''}>Home</NavLink></li>
-            <li><NavLink to="/About" className={({ isActive }) => isActive ? 'active' : ''}>About</NavLink></li>
-        <li><NavLink to="/Products" className={({ isActive }) => isActive ? 'active' : ''}>Products</NavLink></li>
-        <li><NavLink to="/Services" className={({ isActive }) => isActive ? 'active' : ''}>Services</NavLink></li>
-        <li><NavLink to="/Solutions" className={({ isActive }) => isActive ? 'active' : ''}>Solutions</NavLink></li>
-        <li><NavLink to="/Careers" className={({ isActive }) => isActive ? 'active' : ''}>Careers</NavLink></li>
-        <li><NavLink to="/Interns" className={({ isActive }) => isActive ? 'active' : ''}>Interns</NavLink></li>
-         <li><NavLink to="/Contact" className = {({isActive}) => isActive ? 'active' : ''}>Contact</NavLink></li>
-            <a href="#" className="login-btn">login</a>
+          <li><NavLink to="/About" className={({ isActive }) => isActive ? 'active' : ''}>About</NavLink></li>
+          <li><NavLink to="/Products" className={({ isActive }) => isActive ? 'active' : ''}>Products</NavLink></li>
+          <li><NavLink to="/Services" className={({ isActive }) => isActive ? 'active' : ''}>Services</NavLink></li>
+          <li><NavLink to="/Solutions" className={({ isActive }) => isActive ? 'active' : ''}>Solutions</NavLink></li>
+          <li><NavLink to="/Careers" className={({ isActive }) => isActive ? 'active' : ''}>Careers</NavLink></li>
+          <li><NavLink to="/Interns" className={({ isActive }) => isActive ? 'active' : ''}>Interns</NavLink></li>
+          <li><NavLink to="/Contact" className={({ isActive }) => isActive ? 'active' : ''}>Contact</NavLink></li>
+          <Link to="/login" className="login-btn">login</Link>
         </nav>
         <div className="hamburger" id="hamburger" onClick={handleHamburgerClick}>&#9776;</div>
       </div>

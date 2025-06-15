@@ -1,4 +1,4 @@
-* {
+/* * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -76,4 +76,162 @@ button{
     cursor: pointer;
     text-decoration: none;
     font-size: 16px;
+} */
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.solution {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  margin-top: 20px;
+}
+
+h2 {
+  text-align: center;
+  color: #475847;
+  margin-bottom: 30px;
+}
+
+.solution-h4 {
+  text-align: center;
+  color: #1d1c4c;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.solution-para h4 {
+  text-align: center;
+  color: #1d1c4c;
+  margin-bottom: 20px;
+  width: 80%;
+  margin: 0 auto;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.solutionfull-container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+.solution-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+}
+
+.solution-grid img {
+  max-width: 150px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.solution-content {
+  flex: 1;
+  margin-left: 20px;
+}
+
+.solution-content h3 {
+  text-align: center;
+  margin: 0 0 10px;
+  color: #475847;
+}
+
+.solution-content p {
+  margin: 0 0 10px;
+  color: #0F143B;
+}
+
+span {
+  color: #050536;
+}
+
+button {
+  display: block;
+  margin: 0 auto;
+  padding: 10px 20px;
+  background-color: #0F143B;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #232f66;
+}
+
+/* ---------- RESPONSIVE FOR MOBILE SCREENS ---------- */
+@media screen and (max-width: 768px) {
+  .solution-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .solution-content {
+    margin-left: 0;
+    margin-top: 15px;
+  }
+
+  .solution-para h4 {
+    width: 95%;
+    font-size: 14px;
+  }
+
+  .solution-content p {
+    font-size: 14px;
+  }
+
+  .solution-content h3 {
+    font-size: 18px;
+  }
+
+  button {
+    width: 90%;
+    font-size: 14px;
+  }
+
+  .solution-grid img {
+    max-width: 120px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .solution-content h3 {
+    font-size: 15px;
+  }
+
+  .solution-content p {
+    font-size: 13px;
+  }
+
+  .solution-para h4 {
+    font-size: 13px;
+  }
+
+  button {
+    font-size: 13px;
+    padding: 8px 16px;
+  }
+}
+.solution-more{
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
