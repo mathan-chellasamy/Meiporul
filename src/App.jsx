@@ -14,6 +14,15 @@ import Moresolution from '././component/moresolution/moresolution'
 import Positions from './component/Positions/Positions';
 import Login from './component/login/Login';
 import Signup from './component/Signup/Signup';  
+import Jobdesfe from './component/Jobdescription/Jobdesfe';
+import Jobdesbe from './component/Jobdescription/Jobdesbe';
+import Jobdescdevops from './component/Jobdescription/Jobdescdevops';
+import Jobdescdigi from './component/Jobdescription/Jobdescdigi';
+import Jobdescmobile from './component/Jobdescription/Jobdescmobile';
+import Morebrand from './component/Morebranding/Morebrand';
+import Moredesign from './component/Moredesign/Moredesign';
+import Moredevelopment from './component/Moredevelopment/Moredevelopment';
+import Moremarket from './component/Moremarket/Moremarket';
 
 
 
@@ -36,6 +45,15 @@ function App() {
           <Route path="/positions" element={<Positions />} />
           <Route path='/login' element={<Login />} />
           <Route path='/signup' element={<Signup/>}/>
+          <Route path='/jobdescfe' element={<Jobdesfe/>}/>
+          <Route path='/jobdescbe' element={<Jobdesbe/>}/>
+          <Route path='/jobdescdevops' element={<Jobdescdevops/>}/>
+          <Route path='/jobdescdigi' element={<Jobdescdigi/>}/>
+          <Route path='/jobdescmobile' element={<Jobdescmobile/>}/>
+          <Route path="/morebrand" element={<Morebrand/>}/>
+          <Route path='/moredesign' element={<Moredesign/>}/>
+          <Route path='/moredev' element={<Moredevelopment/>}/>
+          <Route path='/moremarket' element={<Moremarket/>}/>
         </Routes>
 
       </Router>

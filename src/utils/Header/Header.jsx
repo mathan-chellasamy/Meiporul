@@ -3,7 +3,7 @@ import logo from '../../assets/logo.png';
 
 import About from '../../component/About/About';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
-
+import 'bootstrap/dist/css/bootstrap.min.css';
 import '../../styles/Headerstyle/Header.css';
 import { useRef } from 'react';
 import { NavLink } from 'react-router-dom';
@@ -41,7 +41,7 @@ function Header() {
   }, [location]);
 
   return (
-    <div>
+    <div position-fixed>
       <div className='navbar'>
         <div className='logo'>
           <img src={logo} alt="logo" />

@@ -128,3 +128,8 @@
         height: auto;
     }
 }
+@media (max-width: 576px) {
+  .text-sm-primary {
+    color: #0d6efd;
+  }
+}

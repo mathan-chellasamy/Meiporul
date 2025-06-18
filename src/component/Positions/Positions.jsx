@@ -1,15 +1,16 @@
 import React from 'react';
 import 'bootstrap/dist/css/bootstrap.min.css';
-import { Link } from 'react-router-dom';
+import { Link, Route } from 'react-router-dom';
 
 function Positions() {
-  const jobData = [{ Position: "Junior Software Developer-BE", Location: "Remote", Posting_Date: "14/6/2025", Experience: "2024,2025 Freshers", Vacancies: "3" }
-    , { Position: "Junior Software Developer-FE", Location: "Remote", Posting_Date: "14/6/2025", Experience: "2024,2025 Freshers", Vacancies: "3" }
-    , { Position: "Junior Devops Engineer", Location: "Remote", Posting_Date: "14/6/2025", Experience: "2024,2025 Freshers", Vacancies: "3" }
-    , { Position: "Digital Marketing AI/ML", Location: "Remote", Posting_Date: "14/6/2025", Experience: "2024,2025 Freshers", Vacancies: "3" }]
+  const jobData = [{ Position: "Junior Software Developer-BE", Location: "Remote", Posting_Date: "14/6/2025", Experience: "2024,2025 Freshers", Vacancies: "3", route: "/jobdescbe" }
+    , { Position: "Junior Software Developer-FE", Location: "Remote", Posting_Date: "14/6/2025", Experience: "2024,2025 Freshers", Vacancies: "3", route: "/jobdescfe" }
+    , { Position: "Junior Devops Engineer", Location: "Remote", Posting_Date: "14/6/2025", Experience: "2024,2025 Freshers", Vacancies: "3", route: "/jobdescdevops" }
+    , { Position: "Digital Marketing AI/ML", Location: "Remote", Posting_Date: "14/6/2025", Experience: "2024,2025 Freshers", Vacancies: "3", route: "/jobdescdigi" }
+    , { Position: "Mobile App developer", Location: "Remote", Posting_Date: "14/6/2025", Experience: "2024,2025 Freshers", Vacancies: "3", route: "/jobdescmobile" }]
   return (
-    <div style={{ background: "linear-gradient(90deg,#cddafd,#fad2e1)", height: "100vh" }}>
-      <div className='d-none d-md-block container pt-5'>
+    <div style={{ background: "linear-gradient(90deg,#cddafd,#fad2e1)", height: "150vh" }}>
+      <div className='d-none d-md-block container' style={{ paddingTop: "100px" }}>
         <table className='table table-hover table-bordered'>
           <thead className='table-dark'>
             <tr>
@@ -32,7 +33,7 @@ function Positions() {
                 <td>{job.Vacancies}</td>
                 <td>
                   <div>
-                    <Link to="/interns" className="btn btn-primary">Apply</Link>
+                    <Link to={job.route} className="btn btn-primary">Job description</Link>
                   </div>
                 </td>
               </tr>
@@ -45,22 +46,31 @@ function Positions() {
         <div className='d-flex justify-content-center align-items-center'>
           <Link to="/careers" className='btn btn-success'>Back to Careers</Link>
         </div>
+        <div className='d-flex justify-content-center align-items-center flex-column m-4 p-4 rounded' style={{ backgroundColor: "#a2d2ff" }}>
+          <p style={{ color: "#6f1d1b" }}>Drop Your Resume here</p>
+          <a href="mailto:techmeiporul@gmail.com" style={{ textDecoration: "none" }}>techmeiporul@gmail.com</a>
+        </div>
       </div>
       {/*Mobile responsive*/}
-      <div className='d-block d-md-none pt-4'>
+      <div className='d-block d-md-none' style={{ paddingTop: "100px" }}>
         {jobData.map((job, idx) => (
           <div key={idx} className='card shadow-sm mb-3 pb-3 mx-3 '>
-              <h4 className='card-title text-center mt-2'>{job.Position}</h4>
-              <p><strong>Posting_Date:</strong>{job.Location}</p>
-              <p><strong>Posting_Date:</strong>{job.Posting_Date}</p>
-              <p><strong>Posting_Date:</strong>{job.Experience}</p>
-              <p><strong>Posting_Date:</strong>{job.Vacancies}</p>
-              <Link to="/interns" className='btn btn-primary mx-5'>Apply</Link>
+            <h4 className='card-title text-center mt-2'>{job.Position}</h4>
+            <p><strong>Posting_Date:</strong>{job.Location}</p>
+            <p><strong>Posting_Date:</strong>{job.Posting_Date}</p>
+            <p><strong>Posting_Date:</strong>{job.Experience}</p>
+            <p><strong>Posting_Date:</strong>{job.Vacancies}</p>
+            <Link to={job.route} className='btn btn-primary mx-5'>Job description</Link>
+
           </div>
         ))}
+        <div className='d-flex justify-content-center align-items-center flex-column card m-3 p-5' style={{ backgroundColor: "#00b4d8", fontSize: "20px" }}>
+          <p className="text-center" style={{ color: "#6f1d1b" }}>Drop Your Resume here</p>
+          <a href="mailto:techmeiporul@gmail.com" style={{ textDecoration: "none", color: "white" }}>techmeiporul@gmail.com</a>
+        </div>
       </div>
     </div>
   )
 }
 
-export default Positions
+export default Positions;
