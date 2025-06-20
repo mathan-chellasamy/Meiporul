@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+.others-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  
+}
+.Others-content {
+  flex: 1; 
+  margin-left: 20px;
+  margin-top: 30px;
+}
+.Others-content h3 {
+  text-align: center;
+  margin: 0 0 10px;
+  color: #475847;
+}
+.Others-content p {
+  color: #0F143B;
+ text-align: justify;
+  margin: 0 0  10px;
+  margin-left: 150px;
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+.Others-content ul li{
+  margin-left: 180px;
+  text-align: left;
+  margin-bottom: 8px;
+}
