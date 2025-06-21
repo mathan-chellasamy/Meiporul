@@ -2,12 +2,13 @@ import React from 'react'
 import 'bootstrap/dist/css/bootstrap.min.css';
 import '../../styles/Jobdescription/Jobdescrip.css';
 import { Link } from 'react-router-dom';
+import Footer from '../../utils/Footer/Footer';
 function Jobdescdevops() {
   return (
-    <div className='container-fluid ' style={{ background: "linear-gradient(90deg,#457b9d,#1d3557)", minHeight: "100vh", paddingTop: "100px" }}>
+    <div className='container-fluid ' style={{  backgroundColor:"#f1faee", minHeight: "100vh", paddingTop: "100px" }}>
       <div className='container'>
-        <h1 className='text-center text-white mb-3'>Job Description</h1>
-        <h2 className='text-center' style={{ color: "#f1faee" }}>DevOps Engineer</h2>
+        <h1 className='text-center text-dark mb-3'>Job Description</h1>
+        <h2 className='text-center text-dark'>DevOps Engineer</h2>
 
         <p className='textjob text-center mt-4'>Gain hands-on experience in Git, GitHub, CI/CD Automation, Cloud Infrastructure</p>
 
@@ -72,7 +73,7 @@ function Jobdescdevops() {
                 Drop your resume at:&nbsp;
                 <a
                   href="mailto:techmeiporul@gmail.com"
-                  style={{ wordBreak: "break-word", color: "#e9edc9" }}
+                  style={{ wordBreak: "break-word", color: "#14213d" }}
                 >
                   techmeiporul@gmail.com
                 </a>
@@ -84,6 +85,7 @@ function Jobdescdevops() {
 
 
       </div>
+      <Footer/>
     </div>
   )
 }

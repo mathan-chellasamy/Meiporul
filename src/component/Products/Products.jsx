@@ -18,7 +18,7 @@ function Products() {
             <img src={product123} alt='product1' />
           </div>
           <div className='product-detail'>
-            <h3 className='product-title'> PRODUCT 1 </h3>
+            <h3 className='product-title'> Smart Exam Gen </h3>
             <p><span>Smart Exam Gen</span> is an AI-powered tool that predicts exam questions and generates accurate answers instantly. Upload your syllabus, choose your subject, and let the platform do the rest. Download ready-made question papers and answers in seconds. Perfect for students, educators, and institutions to save time and boost preparation. Sign up now to simplify your exam workflow with one smart solution.
             </p>
           </div>
@@ -29,7 +29,7 @@ function Products() {
             <img src={product124} alt='product2' />
           </div>
           <div className='product-detail'>
-            <h3 className='product-title'> PRODUCT 2 </h3>
+            <h3 className='product-title'> MPT Devotional App </h3>
             <p><span>MPT Devotional App</span>  is a comprehensive mobile guide to the temples of Tenkasi district. It provides detailed information including temple history, architecture, timings, and location. Each site is documented with precise and reliable data for cultural and spiritual travelers. Designed to assist tourists and devotees in planning seamless temple visits. Explore Tenkasi’s rich heritage with MPT is your trusted devotional travel companion.</p>
           </div>
         </div>
@@ -39,8 +39,8 @@ function Products() {
             <img src={product125} alt='product1' />
           </div>
           <div className='product-detail'>
-            <h3 className='product-title'> PRODUCT 3 </h3>
-            <p className='span-pro'>DigitalTwin
+            <h3 className='product-title'> Digital Twin </h3>
+            <p><span>Digital Twin</span> is an AI-powered tool that predicts exam questions and generates accurate answers instantly. Upload your syllabus, choose your subject, and let the platform do the rest. Download ready-made question papers and answers in seconds. Perfect for students, educators, and institutions to save time and boost preparation. Sign up now to simplify your exam workflow with one smart solution.
             </p>
           </div>
         </div>

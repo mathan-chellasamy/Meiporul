@@ -28,31 +28,31 @@ function Signup() {
   return (
     <>
       <div className='d-flex justify-content-center align-items-center' style={{ height: "90vh" }}>
-        <form className='forms1 forms rounded'onSubmit={handleSignup}>
-          <div className='Login text-center'>
+        <form className='login-forms  rounded'onSubmit={handleSignup}>
+          <div className=' text-center'>
             <h3>Signup</h3>
           </div>
           <div>
-            <label className='form-label Login' htmlFor='create-username'>Username</label>
-            <input type='text' className='form-control fields' id="create-username" value={username} placeholder='Create Username' onChange={(e) => setusername(e.target.value)} required/>
+            <label className='form-label Signup-label' htmlFor='create-username'>Username</label>
+            <input type='text' className='form-control' id="create-username" value={username} placeholder='Create Username' onChange={(e) => setusername(e.target.value)} required/>
           </div>
           <div>
-            <label className='form-label Login' htmlFor='create-fullname'>Fullname</label>
-            <input type='text' className='form-control fields' id="create-fullname" value={fullname} placeholder='Enter Fullname'onChange={(e) => setfullname(e.target.value)} required/>
+            <label className='form-label Signup-label' htmlFor='create-fullname'>Fullname</label>
+            <input type='text' className='form-control' id="create-fullname" value={fullname} placeholder='Enter Fullname'onChange={(e) => setfullname(e.target.value)} required/>
           </div>
           <div>
-            <label className='form-label Login' htmlFor='create-email'>Email</label>
-            <input type='email' className='form-control fields' id="create-email" value={email} placeholder='Enter email' onChange={(e) => setemail(e.target.value)} required/>
+            <label className='form-label Signup-label' htmlFor='create-email'>Email</label>
+            <input type='email' className='form-control' id="create-email" value={email} placeholder='Enter email' onChange={(e) => setemail(e.target.value)} required/>
           </div>
           <div>
-            <label className='form-label Login' htmlFor='create-password'>Password</label>
-            <input type="password"className='form-control fields' id="create-password" value={password} placeholder='Enter password' onChange={(e) => setpassword(e.target.value)} required/>
+            <label className='form-label Signup-label' htmlFor='create-password'>Password</label>
+            <input type="password"className='form-control' id="create-password" value={password} placeholder='Enter password' onChange={(e) => setpassword(e.target.value)} required/>
           </div>
           <div className='d-flex justify-content-center align-items-center' style={{height:"10vh"}}>
-            <button type='submit' className='btn rounded-pill Login-button'>Confirm</button>
+            <button type='submit' className='btn rounded-pill btn-success'>Confirm</button>
           </div>
           <div className='d-flex justify-content-center align-items-center'>
-            <Link to="/login" className='text-decoration-none Login'>Login</Link>
+            <Link to="/login" className='text-decoration-none Login Signup-label'>Login</Link>
           </div>
         </form>
       </div>
@@ -60,4 +60,4 @@ function Signup() {
   )
 }
 
-export default Signup
+export default Signup;

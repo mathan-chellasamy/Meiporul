@@ -35,7 +35,7 @@ function Services() {
                             <li>Product Architecture & Roadmapping</li>
                         </ul>
                         <div className='d-flex justify-content-center align-items-center'>
-                            {/* <a className='problemmain-btn' href='#'>More about branding</a>*/}
+                            <a className='problemmain-btn' href='#'>More about branding</a>
                             <Link to="/moredev" className="btn btn-success">More about our Development</Link>
                         </div>
 
@@ -60,7 +60,7 @@ function Services() {
                         </ul>
                         <div className='d-flex justify-content-center align-items-center'>
                             {/* <a className='problemmain-btn' href='#'>More about branding</a>*/}
-                            <Link to="/morebrand" className="btn btn-success">More about our brands</Link>
+                            {/* <Link to="/morebrand" className="btn btn-success">More about our brands</Link> */}
                         </div>
                     </div>
 

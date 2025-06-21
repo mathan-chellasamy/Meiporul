@@ -2,12 +2,13 @@ import React from 'react'
 import 'bootstrap/dist/css/bootstrap.min.css'
 import '../../styles/Jobdescription/Jobdescrip.css';
 import { Link } from 'react-router-dom'
+import Footer from '../../utils/Footer/Footer';
 function Jobdescdigi() {
     return (
-        <div className='container' style={{ paddingTop: "100px", background: "linear-gradient(90deg,#457b9d,#1d3557)", minheight: "100vh" }}>
+        <div className='container-fluid' style={{ paddingTop: "100px", backgroundColor:"#f1faee", minheight: "100vh" }}>
             <div className='row justify-content-center'>
-                <h1 className='text-center text-white mb-3'>Job Description</h1>
-                <h2 className='text-center' style={{ color: "#f1faee" }}>Digital Marketing AI/ML</h2>
+                <h1 className='text-center text-dark mb-3'>Job Description</h1>
+                <h2 className='text-center text-dark'>Digital Marketing AI/ML</h2>
                 <div className='col-sm-12 col-md-10 col-lg-8'>
 
                     <h5 className='textjob mt-3'>Tools and Technologies used</h5>
@@ -73,7 +74,7 @@ function Jobdescdigi() {
                                 Drop your resume at:&nbsp;
                                 <a
                                     href="mailto:techmeiporul@gmail.com"
-                                    style={{ wordBreak: "break-word", color: "#e9edc9" }}
+                                    style={{ wordBreak: "break-word", color: "#14213d" }}
                                 >
                                     techmeiporul@gmail.com
                                 </a>
@@ -83,6 +84,7 @@ function Jobdescdigi() {
                     </div>
                 </div>
             </div>
+            <Footer/>
         </div>
     )
 }

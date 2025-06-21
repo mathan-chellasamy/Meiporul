@@ -1,4 +1,4 @@
-.forms {
+.login-forms {
     background: rgba(255, 255, 255, 0.1);
     backdrop-filter: blur(10px);
     border: 1px solid rgba(255, 255, 255, 0.2);
@@ -9,29 +9,16 @@
 
 }
 
-.form1 {
+.login-label{
+    color: #008000;
+}
+.Signup-label{
+    color: #008000;
+}
+.login-buttons{
     display: flex;
-    justify-content: center;
+    justify-content:center;
     align-items: center;
-    flex-direction: column;
-    height: 400px;
-    width: 400px;
-}
-
-.fields {
-    /* background:linear-gradient(#ced4da,#adb5bd) ; */
-    background-color: #e9ecef;
-}
-.Login{
-    color: #05668d;
-}
-.Login-button{
-    background-color: #23a4b5;
-    border: none;
-    transition: 1s ease-in;
-    color: white;
-}
-.Login-button:hover{
-    background-color:#07899a ;
-    color: white;
+  
+    width:300px;
 }

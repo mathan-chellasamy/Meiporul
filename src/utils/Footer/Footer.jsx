@@ -1,5 +1,6 @@
 import React from 'react'
 import '../../styles/Footerstyle/Footer.css';
+import {Link} from 'react-router-dom';
 function Footer() {
   return (
     <div>
@@ -18,10 +19,10 @@ function Footer() {
           <div>
             <h4>SERVICES</h4>
             <ul>
-              <li><a href='#'>IT Services</a></li>
-              <li><a href='#'>CIVIL Services</a></li>
-              <li><a href='#'>Engineering Services</a></li>
-              <li><a href='#'>Mechanical Services</a></li>
+              <li><Link to="/itServices">IT Services</Link></li>
+              <li><Link to="/civilService">CIVIL Services</Link></li>
+              <li><Link to="engineeringService">Engineering Services</Link></li>
+              <li><Link to="/mechService">Mechanical Services</Link></li>
               <li><a href='#'>Others</a></li>
             </ul>
           </div>
@@ -38,9 +39,9 @@ function Footer() {
           <div>
             <h4>PRODUCTS</h4>
             <ul>
-              <li><a href='#'>Aeden</a></li>
-              <li><a href='#'>Thiruula</a></li>
-              <li><a href='#'>LMS</a></li>
+              <li><Link to="/products">Aeden</Link></li>
+              <li><Link to="/products">Thiruula</Link></li>
+              <li><Link to="/products">Digital Twin</Link></li>
               
             </ul>
           </div>
