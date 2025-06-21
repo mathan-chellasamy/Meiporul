@@ -18,21 +18,21 @@ function Footer() {
           <div>
             <h4>SERVICES</h4>
             <ul>
-              <li><a href='#'>IT Services</a></li>
-              <li><a href='#'>CIVIL Services</a></li>
-              <li><a href='#'>Engineering Services</a></li>
-              <li><a href='#'>Mechanical Services</a></li>
-              <li><a href='#'>Others</a></li>
+              <li><a href='ITservices'>IT Services</a></li>
+              <li><a href='CIVILservices'>CIVIL Services</a></li>
+              <li><a href='Engineeringservices'>Engineering Services</a></li>
+              <li><a href='Mechanicalservices'>Mechanical Services</a></li>
+              <li><a href='Others'>Others</a></li>
             </ul>
           </div>
           <div>
             <h4>SOLUTIONS</h4>
             <ul>
-              <li><a href='#'>Network Solutions</a></li>
-              <li><a href='#'>Software Solutions</a></li>
-              <li><a href='#'>Testing Solutions</a></li>
-              <li><a href='#'>Web Designing</a></li>
-              <li><a href='#'>Domain Registration</a></li>
+              <li><a href='Networksolutions'>Network Solutions</a></li>
+              <li><a href='Softwaresolutions'>Software Solutions</a></li>
+              <li><a href='Testingsolutions'>Testing Solutions</a></li>
+              <li><a href='Webdesigning'>Web Designing</a></li>
+              <li><a href='Domainregistration'>Domain Registration</a></li>
             </ul>
           </div>
           <div>
