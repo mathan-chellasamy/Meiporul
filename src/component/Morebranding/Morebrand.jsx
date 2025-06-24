@@ -1,6 +1,7 @@
 import React from 'react'; 
-import brand from '../../assets/Morebrands.png'; 
+import brand from '../../assets/Morebrand.jpg'; 
 import '../../styles/Morebrand/Morebrand.css'; 
+import Footer from '../../utils/Footer/Footer';
 
 
 function Morebrand() {
@@ -12,7 +13,7 @@ function Morebrand() {
         </div>
 
         <div className="brand-content"> 
-            <h3>More above Brands</h3> 
+            <h3>More Brands</h3> 
             <p>Bring your brand to across all digital touchpoints “from web to mobile to social".</p>
             <p>What we offer:</p>
         <ul>
@@ -22,6 +23,7 @@ function Morebrand() {
           <li>Style Guides for Dev Teams</li>
         </ul>
         </div>
+        <Footer />
         </div> 
       );
     };

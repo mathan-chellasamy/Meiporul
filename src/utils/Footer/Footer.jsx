@@ -40,7 +40,7 @@ function Footer() {
             <ul>
               <li><a href='#'>Aeden</a></li>
               <li><a href='#'>Thiruula</a></li>
-              <li><a href='#'>LMS</a></li>
+              <li><a href='#'>DigitalTwin</a></li>
               
             </ul>
           </div>

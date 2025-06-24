@@ -1,6 +1,7 @@
 import React from 'react'; 
-import others from '../../assets/Others.png'; 
+import others from '../../assets/Otherservices.jpg'; 
 import '../../styles/Others/Others.css'; 
+import Footer from '../../utils/Footer/Footer';
 
 
 
@@ -23,6 +24,7 @@ return (
             </ul>
             <p>We understand the pace and challenges of growth. That’s why Meiporul Technologies positions itself not just as a service provider, but as a <b>collaborative partner</b> in your journey toward innovation and excellence.</p>
         </div>
+        <Footer /> 
     </div>
 ); 
 }; 
