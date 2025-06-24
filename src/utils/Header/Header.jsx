@@ -1,6 +1,8 @@
 import React from 'react'
 import logo from '../../assets/logo.png';
-
+import { useAuth } from '../../component/Context/Context';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faUser } from '@fortawesome/free-solid-svg-icons';
 import About from '../../component/About/About';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import 'bootstrap/dist/css/bootstrap.min.css';
@@ -9,10 +11,12 @@ import { useRef } from 'react';
 import { NavLink } from 'react-router-dom';
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import {Link} from 'react-router-dom';
+import { Link } from 'react-router-dom';
 function Header() {
   const navMenuRef = useRef(null);
   const location = useLocation();
+  const { user, setUser } = useAuth();
+
 
   useEffect(() => {
     const handleClickOutside = (event) => {
@@ -39,9 +43,13 @@ function Header() {
       navMenuRef.current.classList.remove('show');
     }
   }, [location]);
+  const handlelogout=(e)=>{
+      setUser(null)
+      alert("You logged out")
+  }
 
   return (
-    <div position-fixed>
+    <div>
       <div className='navbar'>
         <div className='logo'>
           <img src={logo} alt="logo" />
@@ -56,7 +64,16 @@ function Header() {
           <li><NavLink to="/Careers" className={({ isActive }) => isActive ? 'active' : ''}>Careers</NavLink></li>
           <li><NavLink to="/Interns" className={({ isActive }) => isActive ? 'active' : ''}>Interns</NavLink></li>
           <li><NavLink to="/Contact" className={({ isActive }) => isActive ? 'active' : ''}>Contact</NavLink></li>
-          <Link to="/login" className="login-btn">login</Link>
+          {/* <Link to="/login" className="login-btn">login</Link> */}
+          {user ? (
+            <div>
+              <FontAwesomeIcon icon={faUser}/>
+              <button onClick={handlelogout}  className='btn btn-danger'>Signout</button>
+            </div>
+          ) :
+            <><Link to="/login" className="login-btn">login</Link>
+            <Link to="/signup" className='login-btn'>Signup</Link></>
+          }
         </nav>
         <div className="hamburger" id="hamburger" onClick={handleHamburgerClick}>&#9776;</div>
       </div>
@@ -64,4 +81,4 @@ function Header() {
   );
 }
 
-export default Header
+export default Header;

@@ -76,7 +76,7 @@
     border: none;
     border-radius: 5px;
 } */
-.forms {
+.intern-forms {
     background: rgba(255, 255, 255, 0.1);
     backdrop-filter: blur(10px);
     border: 1px solid rgba(255, 255, 255, 0.2);
@@ -85,51 +85,16 @@
     width: 100%;
     max-width: 400px;
 }
-.Joining-form{
-    animation: letters 3s ease-in-out 1s forwards ;
-    transition: 1s;
+.intern-label{
+    color: green;
 }
-@keyframes letters {
-    0%{
-        color: #a4ac86;
-    }
-    50%{
-        color: #656d4a;
-    }
-    100%{
-        color:#414833 ;
-    }
+.intern-card{
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    transition: 0.2s ease-in;
 }
-.fields{
-    color: #0d3b66;
-}
-
-@media (maxwidth:728px) {
-    .grid {
-        width: 100%;
-    }
-
-    .student-grid {
-        width: 100%;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .student-grid img {
-        width: 150px;
-        height: 150px;
-
-    }
-}
-
-@media (max-width:1200px) {
-    .studentimage-container {
-        width: 100%;
-        height: auto;
-    }
-}
-@media (max-width: 576px) {
-  .text-sm-primary {
-    color: #0d6efd;
-  }
+.intern-card:hover{
+    transform: translateY(-10px);
 }

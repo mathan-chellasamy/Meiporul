@@ -2,6 +2,7 @@ import React from 'react';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import '../../styles/Jobdescription/Jobdescrip.css';
 import { Link } from 'react-router-dom';
+import Footer from '../../utils/Footer/Footer';
 
 function Jobdescmobile() {
   return (
@@ -9,13 +10,13 @@ function Jobdescmobile() {
       className="container-fluid"
       style={{
         paddingTop: "100px",
-        background: "linear-gradient(90deg,#457b9d,#1d3557)",
+       backgroundColor:"#f1faee",
         minHeight: "100vh"
       }}
     >
       <div className="container">
-        <h1 className="text-center text-white mb-3">Job Description</h1>
-        <h2 className="text-center" style={{ color: "#f1faee" }}>
+        <h1 className="text-center text-dark mb-3">Job Description</h1>
+        <h2 className="text-center text-dark" >
           App Developer
         </h2>
 
@@ -87,7 +88,7 @@ function Jobdescmobile() {
                 Drop your resume at:&nbsp;
                 <a
                   href="mailto:techmeiporul@gmail.com"
-                  style={{ wordBreak: "break-word", color: "#e9edc9" }}
+                  style={{ wordBreak: "break-word", color: "#14213d" }}
                 >
                   techmeiporul@gmail.com
                 </a>
@@ -100,6 +101,7 @@ function Jobdescmobile() {
           </div>
         </div>
       </div>
+      <Footer/>
     </div>
   );
 }

@@ -2,15 +2,16 @@ import React from 'react';
 import 'bootstrap/dist/css/bootstrap.min.css'
 import '../../styles/Jobdescription/Jobdescrip.css';
 import {Link} from 'react-router-dom'
+import Footer from '../../utils/Footer/Footer';
 function Jobdesfe() {
     return (
-        <div className='container-fluid' style={{ paddingTop: "100px", background: "linear-gradient(90deg,#457b9d,#1d3557)", minHeight: "100vh" }}>
+        <div className='container-fluid' style={{ paddingTop: "100px",  backgroundColor:"#f1faee", minHeight: "100vh" }}>
             <div className='container'>
                 <div className='row justify-content-center'>
                     <div className='col-12 col-md-10 col-lg-8'>
 
-                        <h1 className='text-center text-white mb-3'>Job Description</h1>
-                        <h2 className='text-center' style={{ color: "#f1faee" }}>Junior Software Developers - Frontend</h2>
+                        <h1 className='text-center text-dark mb-3'>Job Description</h1>
+                        <h2 className='text-center text-dark' >Junior Software Developers - Frontend</h2>
                         <p className='textjob text-center mt-4'>Shaping Interfaces. Building Experiences. Learning by Doing.</p>
 
                         <h5 className='textjob pt-3'>Skills</h5>
@@ -65,7 +66,7 @@ function Jobdesfe() {
                                 Drop your resume at:&nbsp;
                                 <a
                                     href="mailto:techmeiporul@gmail.com"
-                                    style={{ wordBreak: "break-word", color: "#e9edc9" }}
+                                    style={{ wordBreak: "break-word", color: "#14213d" }}
                                 >
                                     techmeiporul@gmail.com
                                 </a>
@@ -75,6 +76,7 @@ function Jobdesfe() {
                     </div>
                 </div>
             </div>
+            <Footer/>
         </div>
     )
 }

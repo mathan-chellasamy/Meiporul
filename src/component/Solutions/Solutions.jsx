@@ -83,7 +83,7 @@ function Solutions() {
 
             </div>
             <div className='solution-more'>
-                <button onClick={() => navigate('/moresolution')}>more about solution </button>
+                <button onClick={() => navigate('/moresolution')}>More </button>
             </div><br /><br />
             <Footer />
         </div>

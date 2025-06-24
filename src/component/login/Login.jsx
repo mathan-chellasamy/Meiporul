@@ -4,17 +4,19 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import '../../styles/LoginStyle/Login.css'
 import { Link } from 'react-router-dom';
 import { useNavigate } from 'react-router-dom';
-import { useGoogleLogin } from '@react-oauth/google';
-import { FcGoogle } from 'react-icons/fc';
+import { useAuth } from '../Context/Context';
+
 function Login() {
     const [email, setemail] = useState('');
     const [password, setpassword] = useState('');
+    const {user,setUser} = useAuth()
     const navigate = useNavigate();
     const handleSubmit = (e) => {
         e.preventDefault()
         axios.post('https://api.meiporul.in/user_auth/login', { email: email, password: password })
             .then(response => {
                 console.log('Posted credentials')
+                setUser(null)
                 alert(`${email} is loged`)
                 setemail('')
                 setpassword('')
@@ -24,63 +26,30 @@ function Login() {
                 console.error('The error is', error)
             })
     };
-    const login = useGoogleLogin({
-        onSuccess: tokenResponse => {
-            console.log('Google login success:', tokenResponse);
-            // You can send tokenResponse.access_token to backend
-            navigate('/dashboard')
-        },
-        onError: () => {
-            console.log('Google login failed');
-        }
-    });
+
 
     return (
         <>
-            <div className='d-flex justify-content-center align-items-center' style={{ height: "100vh" }}>
-                <form className='form1 forms rounded' onSubmit={handleSubmit} style={{ height: "65vh" }}>
-                    <div>
-                        <h3 className='Login'>Login</h3>
+            <div className='d-flex justify-content-center align-items-center m-5' style={{ height: "85vh" }} >
+                <form className='login-forms d-flex justify-content-center align-items-center flex-column' style={{ height: "400px", width: "450px" }} onClick={handleSubmit}>
+                    <div className='m-3'>
+                        <label className='form-label login-label' value={email} htmlFor='email'>Email</label>
+                        <input type='email' onChange={(e) => setemail(e.target.value)} id='email' value={email} className='form-control' placeholder='Enter your email' />
                     </div>
-                    <div>
-                        <label className='form-label Login' htmlFor='email'>Email</label>
-                        <input type="email" id="email" className='form-control mb-5 fields' placeholder='Enter Email' value={email} onChange={(e) => setemail(e.target.value)} style={{ width: "350px" }} required />
+                    <div className='m-3'>
+                        <label className='form-label login-label' htmlFor='password' >Password</label>
+                        <input type='password' onChange={(e) => setpassword(e.target.value)} id='password' value={password} className='form-control' placeholder='Enter your password' />
                     </div>
-                    <div>
-                        <label className='form-label Login' htmlFor='password'>Password</label>
-                        <input type="password" id="password" className='form-control fields' placeholder='Enter password' value={password} onChange={(e) => setpassword(e.target.value)} style={{ width: "350px" }} required />
+                    <div className='m-3 '>
+                        <span className=''>Don't have a account ? </span><Link to="/signup" className='login-label'>Create new</Link>
                     </div>
-                    <div className='d-flex justify-content-center align-items-center position-relative' style={{ height: "20vh", width: "350px" }}>
-                        <button type="submit" className='btn Login-button position-absolute start-0 mt-3 rounded-pill'>Login</button>
-                        {/* <a href="/Forgotpassword" className='position-absolute end-0 Login text-decoration-none mt-3'>Forgot password?</a> */}
-                    </div>
-                    <div className='d-flex justify-content-center align-items-center  position-relative' style={{ height: "15vh", width: "350px" }}>
-                        <p className='position-absolute start-0 mt-3'>Dont't have an account? <Link to="/signup" className='text-decoration-none Login'>Create New</Link> </p>
-                    </div>
-                    <div className="d-flex align-items-center my-3" style={{ width: '100%' }}>
-                        <hr style={{ flex: 1, height: '1px', backgroundColor: 'black', border: 'none' }} />
-                        <p className="mx-3 mb-0 Login">or Login with</p>
-                        <hr style={{ flex: 1, height: '1px', backgroundColor: 'black', border: 'none' }} />
-                    </div>
-
-                    <div className='d-flex justify-content-center mt-1'>
-
-                        <button
-                            type="button"
-                            onClick={() => login()}
-                            style={{
-                                background: 'none',
-                                border: 'none',
-                                cursor: 'pointer',
-                                padding: '0',
-                            }}
-                            title="Sign in with Google"
-                        >
-                            <FcGoogle size={32} />
-                        </button>
+                    <div className='login-buttons'>
+                        <button type='submit' className='btn btn-success'>Login</button>
 
                     </div>
-
+                    <div className='d-flex align-items-center justify-content-center'>
+                        <Link to="/home" className='mt-2 login-label'>home</Link>
+                    </div>
 
 
 
