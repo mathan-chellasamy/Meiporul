@@ -6,7 +6,7 @@
 }
 .dev-img {
   width: 100%;
-  height: auto;
+  height: 510px;
   object-fit: cover;
   
 }
@@ -31,4 +31,5 @@
   text-align: left;
   margin-bottom: 8px;
 }
+
 
