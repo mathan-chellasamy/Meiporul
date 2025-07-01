@@ -8,12 +8,12 @@ import Footer from '../../utils/Footer/Footer';
 
 function Application() {
     return (
-        <div style={{paddingTop:"60px",paddingBottom:"40px"}}>
+        <div style={{paddingTop:"60px"}}>
             <div>
                 <h2>Join our Team</h2>
             </div >
             <div className='d-flex justify-content-center align-items-center p-3'>
-                <form className="border intern-forms rounded" style={{ height: "70vh", width: "450px" }}>
+                <form className="border intern-forms rounded" style={{ height: "70vh", width: "450px",paddingBottom:"40px" }}>
                     <div className='p-2'>
                         <label className='form-label intern-label' htmlFor='name' >Name</label>
                         <input type='text' id='name' className='form-control' placeholder='Enter Your name' />
