@@ -1,6 +1,7 @@
 import React from 'react'
-import design from '../../assets/Moredesigns.png'; 
+import design from '../../assets/Moredesign.jpg';  
 import '../../styles/Moredesigns/Moredesigns.css'; 
+import Footer from '../../utils/Footer/Footer';
 
 function Moredesign() {
   return (
@@ -10,7 +11,7 @@ function Moredesign() {
     </div>
 
     <div className="design-content"> 
-            <h3>More above Designs</h3>
+            <h3>More Designs</h3>
             <p>Whether you are building a product from scratch or refining an existing one, our design team blends creativity with strategy to help you stand out and succeed.</p>
           <ul>
             <li>UI/UX Roadmapping</li>
@@ -20,8 +21,9 @@ function Moredesign() {
 
           </ul>
           </div>
+          <Footer /> 
           </div>
-  )
-}
+  ); 
+}; 
 
 export default Moredesign

@@ -1,6 +1,7 @@
 import React from 'react'
-import marketing from '../../assets/Moremarketing.png'; 
+import marketing from '../../assets/Moremarket.jpg'; 
 import '../../styles/Moremarketing/Moremarketing.css'; 
+import Footer from '../../utils/Footer/Footer';
 
 function Moremarket() {
     return (
@@ -10,7 +11,7 @@ function Moremarket() {
                 </div> 
 
                 <div className="market-content">
-                    <h3>More above Marketing</h3>
+                    <h3>More Marketing</h3>
                     <p>We create smart, goal-oriented marketing strategies aligned with your product, audience, and growth stage.</p>
                     <p>We market through</p>
                     <ul>
@@ -19,9 +20,8 @@ function Moremarket() {
                         <li>----------</li>
                     </ul>
                 </div>
-
-        
-        </div> 
+                <Footer /> 
+         </div> 
     ); 
 }; 
 
