@@ -25,6 +25,9 @@ import Moredevelopment from './component/Moredevelopment/Moredevelopment';
 import Moremarket from './component/Moremarket/Moremarket';
 import { AuthProvider } from './component/Context/Context';
 import Scroll from './component/Scroll/Scroll';
+import Forgotpassword from './component/Forgotpassword/Forgotpassword';
+import Profile from './component/Profile/Profile';
+import Application from './component/Application/Application';
 
 
 
@@ -59,7 +62,9 @@ function App() {
             <Route path='/moredesign' element={<Moredesign />} />
             <Route path='/moredev' element={<Moredevelopment />} />
             <Route path='/moremarket' element={<Moremarket />} />
-
+            <Route path='/forgotpassword' element={<Forgotpassword/>}/>
+            <Route path='/profile' element={<Profile/>}/>
+            <Route path='/apply' element={<Application/>}/>
           </Routes>
 
         </Router>

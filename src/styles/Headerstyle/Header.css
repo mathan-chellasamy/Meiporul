@@ -102,3 +102,36 @@ body {
 .nav-menu li .active {
   color: #00A100;
 }
+.dropdown{
+  position: relative;
+}
+.dropdown-menu{
+  display: none;
+  position: absolute;
+  padding:0;
+  text-align:left;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  z-index: 999;
+  list-style: none;
+  min-width: 150px;
+  margin: 0;
+  
+  pointer-events: auto;
+}
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+.dropdown-toggle{
+  cursor: pointer;
+}
+.profile{
+  margin-right: 20px;
+  margin-bottom: 10px;
+}
+.profile-head{
+  color: #475847;
+}
+.profile-head:hover{
+  color: #00A100;
+  cursor: pointer;
+}

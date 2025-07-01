@@ -1,58 +1,61 @@
 .services-home {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    padding: 20px;
-    gap: 30px;
-  }
-  
-  .service-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 50px;
-    margin-top: 30px;
-    margin-bottom: 40px;
-  }
-  .service-box {
-    border: 0.5px solid #0F143B;
-    padding: 20px;
-    display: flex;
-    width: 550px;
-    gap: 20px;
-    align-items: center;
-    background: #fff;
-    border-radius: 20px;
-  }
-  
-  /*.read-more {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  gap: 30px;
+}
+
+.service-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 30px;
+  margin-bottom: 40px;
+}
+
+.service-box {
+  border: 0.5px solid #0F143B;
+  padding: 20px;
+  display: flex;
+  width: 550px;
+  gap: 20px;
+  align-items: center;
+  background: #fff;
+  border-radius: 20px;
+}
+
+/*.read-more {
     margin-top: 40px;
   }*/
-  
-  
-  .service-box img {
-    width: 100px;
-  }
-  
-  .service-box h4 {
-    text-align: center;
-    font-size: larger;
-    margin-bottom: 20px;
-    color: #475847 ;
-  }
-  .service-box p {
-    text-align: justify;
-    font-size: 16px;
-    text-indent: 20px;
-    line-height: 1.5;
-    
-    
-  }
-  span{
-    padding-left: 20px;
-  }
-  
-  /*.read-more {
+
+
+.service-box img {
+  width: 100px;
+}
+
+.service-box h4 {
+  text-align: center;
+  font-size: larger;
+  margin-bottom: 20px;
+  color: #475847;
+}
+
+.service-box p {
+  text-align: justify;
+  font-size: 16px;
+  text-indent: 20px;
+  line-height: 1.5;
+
+
+}
+
+span {
+  padding-left: 20px;
+}
+
+/*.read-more {
     display: block;
     text-align: center;
     margin: 30px auto;
@@ -62,87 +65,94 @@
     border-radius: 5px;
     width: fit-content;
   }*/
-  a{
-    text-decoration: none;
-  }
-  @media (max-width: 768px) {
-    .services-home {
-      flex-direction: column;
-      align-items: center;
-      
-     
-    }
-   .service-container {
-      
-      width: 100%;
-    }
-  
-  
-    .service-box {
-      flex-direction: column;
-      align-items: flex-start;
-    }
-  }
-
-
-  .image-container {
-    position: relative;
-
-      display: flex;
-      justify-content: flex-start;
-      align-items: center;
-
-  }
-
-  .text {
-    position: absolute;
-    top: 40%;
-    left: 4%;
-    z-index: 2;
-    color: #ffffff;
-    font-size: 5em;
-    font-family: Arial, sans-serif;
-    text-shadow:
-        0 0 5px rgb(184, 211, 209),
-        0 0 10px rgb(184, 212, 212),
-        0 0 20px rgb(184, 212, 212),
-        0 0 40px rgb(184, 212, 212),
-        0 0 80px rgb(184, 212, 212);
-  }
-  
-  .text1 {
-    position: absolute;
-    top: 50%;
-    left: 2%;
-    z-index: 3;
-    padding-top: 30px;
-    color: #ffffff;
-    font-size: 5em;
-    font-family: Arial, sans-serif;
-    text-shadow:
-        0 0 5px rgb(184, 212, 212),
-        0 0 10px rgb(184, 212, 212),
-        0 0 20px rgb(184, 212, 212),
-        0 0 40px rgb(184, 212, 212),
-        0 0 80px rgb(184, 212, 212);
-  }
-  .home{
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-    margin-top: 50px;
-    
+a {
+  text-decoration: none;
 }
-  
+
 @media (max-width: 768px) {
-  .text, .text1 {
+  .services-home {
+    flex-direction: column;
+    align-items: center;
+
+
+  }
+
+  .service-container {
+
+    width: 100%;
+  }
+
+
+  .service-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+
+.image-container {
+  position: relative;
+
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+
+}
+
+.text {
+  position: absolute;
+  top: 40%;
+  left: 4%;
+  z-index: 2;
+  color: #ffffff;
+  font-size: 5em;
+  font-family: Arial, sans-serif;
+  text-shadow:
+    0 0 5px rgb(184, 211, 209),
+    0 0 10px rgb(184, 212, 212),
+    0 0 20px rgb(184, 212, 212),
+    0 0 40px rgb(184, 212, 212),
+    0 0 80px rgb(184, 212, 212);
+}
+
+.text1 {
+  position: absolute;
+  top: 50%;
+  left: 2%;
+  z-index: 3;
+  padding-top: 30px;
+  color: #ffffff;
+  font-size: 5em;
+  font-family: Arial, sans-serif;
+  text-shadow:
+    0 0 5px rgb(184, 212, 212),
+    0 0 10px rgb(184, 212, 212),
+    0 0 20px rgb(184, 212, 212),
+    0 0 40px rgb(184, 212, 212),
+    0 0 80px rgb(184, 212, 212);
+}
+
+.home {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  margin-top: 50px;
+
+}
+
+
+@media (max-width: 768px) {
+
+  .text,
+  .text1 {
     font-size: 5vw;
   }
 }
 
 @media (max-width: 480px) {
-  .text, .text1 {
+
+  .text,
+  .text1 {
     font-size: 6vw;
   }
 }
-

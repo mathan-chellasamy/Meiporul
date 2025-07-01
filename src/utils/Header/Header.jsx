@@ -43,9 +43,10 @@ function Header() {
       navMenuRef.current.classList.remove('show');
     }
   }, [location]);
-  const handlelogout=(e)=>{
-      setUser(null)
-      alert("You logged out")
+  const handlelogout = (e) => {
+    const StoredId=localStorage.getItem('userId')
+    setUser(null)
+    alert("log out successfully")
   }
 
   return (
@@ -58,21 +59,46 @@ function Header() {
 
           <li><NavLink to="/home" end className={({ isActive }) => isActive ? 'active' : ''}>Home</NavLink></li>
           <li><NavLink to="/About" className={({ isActive }) => isActive ? 'active' : ''}>About</NavLink></li>
-          <li><NavLink to="/Products" className={({ isActive }) => isActive ? 'active' : ''}>Products</NavLink></li>
-          <li><NavLink to="/Services" className={({ isActive }) => isActive ? 'active' : ''}>Services</NavLink></li>
-          <li><NavLink to="/Solutions" className={({ isActive }) => isActive ? 'active' : ''}>Solutions</NavLink></li>
+          <li className='dropdown'>
+            <span className='dropdown-toggle'>Products</span>
+            <ul className='dropdown-menu'>
+              <li><NavLink to="/products">Aedan</NavLink></li>
+              <li><NavLink to="/products">Thiruulla</NavLink></li>
+              <li><NavLink to="/products">Digital Twin</NavLink></li>
+            </ul>
+          </li>
+          <li className='dropdown'>
+            <span className='dropdown-toggle'>Services</span>
+            <ul className='dropdown-menu'>
+              <li><NavLink to="/moredev">Development</NavLink></li>
+              <li><NavLink to="/morebrand">Branding</NavLink></li>
+              <li><NavLink to="/moredesign">Designs</NavLink></li>
+              <li><NavLink to="/moremarket">Marketing</NavLink></li>
+            </ul>
+          </li>
+          <li className='dropdown'>
+            <span className='dropdown-toggle'>Solutions</span>
+            <ul className='dropdown-menu'>
+              <li><NavLink to="/products">Network solutions</NavLink></li>
+              <li><NavLink to="/products">Software solutions</NavLink></li>
+              <li><NavLink to="/products">Testing Solutions</NavLink></li>
+              <li><NavLink to="/products">Web Design</NavLink></li>
+              <li><NavLink to="/products">Domain-Registration</NavLink></li>
+            </ul>
+          </li>
           <li><NavLink to="/Careers" className={({ isActive }) => isActive ? 'active' : ''}>Careers</NavLink></li>
           <li><NavLink to="/Interns" className={({ isActive }) => isActive ? 'active' : ''}>Interns</NavLink></li>
           <li><NavLink to="/Contact" className={({ isActive }) => isActive ? 'active' : ''}>Contact</NavLink></li>
           {/* <Link to="/login" className="login-btn">login</Link> */}
           {user ? (
             <div>
-              <FontAwesomeIcon icon={faUser}/>
-              <button onClick={handlelogout}  className='btn btn-danger'>Signout</button>
+              
+            <Link to="/profile"> <FontAwesomeIcon icon={faUser} className='profile profile-head' /></Link>
+              <button onClick={handlelogout} className='btn btn-danger profile'>Signout</button>
             </div>
           ) :
             <><Link to="/login" className="login-btn">login</Link>
-            <Link to="/signup" className='login-btn'>Signup</Link></>
+              <Link to="/signup" className='login-btn'>Signup</Link></>
           }
         </nav>
         <div className="hamburger" id="hamburger" onClick={handleHamburgerClick}>&#9776;</div>
