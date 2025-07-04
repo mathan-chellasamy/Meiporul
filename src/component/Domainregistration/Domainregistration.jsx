@@ -22,4 +22,4 @@ function Domainregistration() {
     ); 
     
 }; 
-export default Domainregistration  
+export default Domainregistration;  

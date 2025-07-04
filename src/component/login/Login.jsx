@@ -20,8 +20,9 @@ function Login() {
 
             .then(response => {
                 console.log('Posted credentials', response.data)
-                const userId=response.data.detail.user_id;
+                const userId = response.data.detail.data.user_id;
                 localStorage.setItem('userId',userId)
+                console.log("userId saved  localStorage:", userId); 
                 setUser(response.data)
                 
                 setModalmessage("Welcome again");
@@ -37,6 +38,8 @@ function Login() {
                     const message = error.response.data?.detail || "Something went wrong";
 
                     if (status === 401 || message.toLowerCase().includes("invalid")) {
+                        setModalmessage("Invalid email or password")
+                        setModalmodel(true)
                         setErrorMessage("Invalid email or password");
                     } else if (status === 500) {
                         setErrorMessage("Server error. Please try again later.");

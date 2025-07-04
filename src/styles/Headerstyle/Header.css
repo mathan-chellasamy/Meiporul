@@ -70,7 +70,7 @@ body {
   background-color: #0F143B;
 }
 
-/* Responsive Design */
+
 @media (max-width: 768px) {
   .nav-menu {
     position: absolute;
@@ -96,33 +96,59 @@ body {
   }
   .login-btn{margin-bottom: 5px;
   }
+  .dropdown {
+    width: 100%;
+  }
+
+  .dropdown-menu {
+    position: static;
+    box-shadow: none;
+  }
+
+  .dropdown-menu li a {
+    padding-left: 25px;
+  }
 }
 
 
 .nav-menu li .active {
   color: #00A100;
 }
-.dropdown{
-  position: relative;
-}
-.dropdown-menu{
+.dropdown-menu {
   display: none;
   position: absolute;
-  padding:0;
-  text-align:left;
+  top: 100%; 
+  left: 0;   
+  background-color: white;
+  padding: 0;
+  border-radius: 4px;
   box-shadow: 0 4px 8px rgba(0,0,0,0.1);
   z-index: 999;
   list-style: none;
-  min-width: 150px;
-  margin: 0;
-  
-  pointer-events: auto;
+  min-width: 160px;
 }
-.dropdown:hover .dropdown-menu{
-    display: block;
+
+.dropdown-menu.show {
+  display: block;
 }
-.dropdown-toggle{
-  cursor: pointer;
+
+
+.dropdown-toggle {
+  font-weight: 700;
+  color: #0F143B;
+}
+
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 15px;
+  color: #0F143B;
+  text-decoration: none;
+}
+
+.dropdown-menu li a:hover {
+  background-color: #f0f0f0;
+  color: #00A100;
 }
 .profile{
   margin-right: 20px;

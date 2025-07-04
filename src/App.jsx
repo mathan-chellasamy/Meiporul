@@ -28,6 +28,19 @@ import Scroll from './component/Scroll/Scroll';
 import Forgotpassword from './component/Forgotpassword/Forgotpassword';
 import Profile from './component/Profile/Profile';
 import Application from './component/Application/Application';
+import Freshers from './component/Freshers/freshers';
+import WorkWomen from './component/WorkWomen/WorkWomen';
+import NonIt from './component/NonIt/NonIt';
+import CIVILservices from './component/CIVILservices/CIVILservices';
+import Domainregistration from './component/Domainregistration/Domainregistration';
+import Engineeringservices from './component/Engineeringservices/Engineeringservices';
+import ITservices from './component/ITservices/ITservices';
+import Mechanicalservices from './component/Mechanicalservices/Mechanicalservices';
+import Networksolutions from './component/Networksolutions/Networksolutions';
+import Others from './component/Others/Others';
+import Softwaresolutions from './component/Softwaresolutions/Softwaresolutions';
+import Testingsolutions from './component/Testingsolutions/Testingsolutions';
+import Webdesigning from './component/Webdesigning/Webdesigning';
 
 
 
@@ -65,6 +78,21 @@ function App() {
             <Route path='/forgotpassword' element={<Forgotpassword/>}/>
             <Route path='/profile' element={<Profile/>}/>
             <Route path='/apply' element={<Application/>}/>
+            <Route path='/freshers' element={<Freshers/>}/>
+            <Route path='/housewives' element={<WorkWomen/>}/>
+            <Route path='/nonit' element={<NonIt/>}/>
+            <Route path='/civilservice' element={<CIVILservices/>}/>
+            <Route path='/Domainregister' element={<Domainregistration/>}/>
+            <Route path='/Engineerservice' element={<Engineeringservices/>}/>
+            <Route path='/Itservice' element={<ITservices/>}/>
+            <Route path ="/mechanicalservices" element={<Mechanicalservices/>}/>
+            <Route path="/networksolution" element={<Networksolutions/>}/>
+            <Route path='/others' element={<Others/>}/>
+            <Route path="/softwaresolution" element={<Softwaresolutions/>}/>
+            <Route path="/testingsolution" element={<Testingsolutions/>}/>
+            <Route path="/webdesign" element={<Webdesigning/>}/>
+
+
           </Routes>
 
         </Router>

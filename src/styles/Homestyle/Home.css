@@ -4,6 +4,7 @@
   justify-content: center;
   padding: 20px;
   gap: 30px;
+  
 }
 
 .service-container {
@@ -96,7 +97,7 @@ a {
   display: flex;
   justify-content: flex-start;
   align-items: center;
-
+ 
 }
 
 .text {
@@ -135,9 +136,9 @@ a {
 .home {
   width: 100%;
   height: auto;
-  object-fit: cover;
+  object-fit:cover;
   margin-top: 50px;
-
+  
 }
 
 
@@ -147,6 +148,8 @@ a {
   .text1 {
     font-size: 5vw;
   }
+
+
 }
 
 @media (max-width: 480px) {
@@ -154,5 +157,44 @@ a {
   .text,
   .text1 {
     font-size: 6vw;
+    
   }
+  .Getprojectbtn{
+     padding: 0;
+     width: 100px;
+     margin-top: 2px;
+  }
+  .text1{
+    padding-top: 15px;
+  }
+
+}
+
+.Getprojectbtn{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  white-space: nowrap;
+  position: absolute;
+  top: 80%;
+  left: 2%;
+  background-color: #f8f7ff;
+  z-index: 4;
+  color: #0F143B;
+  box-shadow:  0 0 5px rgb(184, 212, 212),
+    0 0 10px rgb(184, 212, 212),
+    0 0 20px rgb(184, 212, 212),
+    0 0 40px rgb(184, 212, 212),
+    0 0 80px rgb(184, 212, 212);;
+}
+
+.Getprojectbtn:hover{
+  color: white;
+   box-shadow:  0 0 5px rgb(184, 212, 212),
+    0 0 10px rgb(184, 212, 212),
+    0 0 20px rgb(184, 212, 212),
+    0 0 40px rgb(184, 212, 212),
+    0 0 80px rgb(184, 212, 212);;
+    background-color: #05668d;
+
 }

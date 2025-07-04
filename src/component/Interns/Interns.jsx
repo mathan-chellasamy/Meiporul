@@ -71,6 +71,7 @@ import { Link } from 'react-router-dom';
 import Footer from '../../utils/Footer/Footer';
 
 function Students() {
+    
     return (
         <div>
             <div className='studentimage-container'>
@@ -124,8 +125,40 @@ function Students() {
                 </div>
 
             </div>
-            <div>
-                <Link to="/apply" className='btn btn-success'>Apply</Link>
+            <div className='container-fluid' style={{padding:"50px"}}>
+                <h2>CHOOSE YOUR INTERN TYPE</h2>
+                <div className='row'>
+                    <div className='col-12 col-md-4 col-lg-4 d-flex pt-sm-2 p-3'>
+                        <div className='card w-100 intern-card' style={{minHeight:"150px"}}>
+                            <span className='card-header text-center'>Fresher</span>
+                            <div className='card-body'>To know briefly about the description for you please click below to know more</div>
+                            <div className='d-flex justify-content-center align-items-center mb-3'>
+                                <Link to="/freshers" className='btn btn-success'>I'm interested</Link>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div className='col-12 col-md-4 col-lg-4 d-flex pt-sm-2 p-3'>
+                        <div className='card w-100 intern-card' style={{minHeight:"150px"}}>
+                            <span className='card-header text-center'>Non-IT</span>
+                            <div className='card-body'>To know briefly about the description for you please click below to know more</div>
+                            <div className='d-flex justify-content-center align-items-center mb-3'>
+                                <Link to="/nonit" className='btn btn-success'>I'm interested</Link>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div className='col-12 col-md-4 col-lg-4 d-flex pt-sm-2 p-3'>
+                        <div className='card w-100 intern-card' style={{minHeight:"150px"}}>
+                            <span className='card-header text-center'>House-Wives (IT)</span>
+                            <div className='card-body'>To know briefly about the description for you please click below to know more</div>
+                            <div className='d-flex justify-content-center align-items-center mb-3'>
+                                <Link to="/housewives" className='btn btn-success'>I'm interested</Link>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
             </div>
         <Footer/>
         </div>

@@ -12,10 +12,19 @@ import { NavLink } from 'react-router-dom';
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { Link } from 'react-router-dom';
+import { useState } from 'react';
+import axios from 'axios'
 function Header() {
   const navMenuRef = useRef(null);
   const location = useLocation();
   const { user, setUser } = useAuth();
+
+  const [openDropdown, setOpenDropdown] = useState(null);
+
+  const toggleDropdown = (menu) => {
+    setOpenDropdown(openDropdown === menu ? null : menu);
+  };
+
 
 
   useEffect(() => {
@@ -43,11 +52,32 @@ function Header() {
       navMenuRef.current.classList.remove('show');
     }
   }, [location]);
-  const handlelogout = (e) => {
-    const StoredId=localStorage.getItem('userId')
-    setUser(null)
-    alert("log out successfully")
-  }
+  const handlelogout = () => {
+    const userId = localStorage.getItem('userId');
+    if (!userId) {
+      alert("No user logged in.");
+      return;
+    }
+
+    axios.post(`https://api.meiporul.in/user_auth/logout?user_id=${userId}`)
+      .then(response => {
+        const status = response.data?.detail?.status;
+        const message = response.data?.detail?.message;
+
+        if (status === "success" && message === "User logged out successfully") {
+          localStorage.removeItem('userId');
+          setUser(null);
+          alert("Thank you visiting , Log out successfully");
+        } else {
+          alert("Unexpected response. Please try again.");
+        }
+      })
+      .catch(error => {
+        console.error("The error is", error);
+        alert("Logout failed. Please try again.");
+      });
+  };
+
 
   return (
     <div>
@@ -60,16 +90,19 @@ function Header() {
           <li><NavLink to="/home" end className={({ isActive }) => isActive ? 'active' : ''}>Home</NavLink></li>
           <li><NavLink to="/About" className={({ isActive }) => isActive ? 'active' : ''}>About</NavLink></li>
           <li className='dropdown'>
-            <span className='dropdown-toggle'>Products</span>
-            <ul className='dropdown-menu'>
+            <span className='dropdown-toggle' onClick={() => toggleDropdown('products')}>
+              Products
+            </span>
+            <ul className={`dropdown-menu ${openDropdown === 'products' ? 'show' : ''}`}>
               <li><NavLink to="/products">Aedan</NavLink></li>
               <li><NavLink to="/products">Thiruulla</NavLink></li>
               <li><NavLink to="/products">Digital Twin</NavLink></li>
             </ul>
           </li>
+
           <li className='dropdown'>
-            <span className='dropdown-toggle'>Services</span>
-            <ul className='dropdown-menu'>
+            <span className='dropdown-toggle' onClick={() => toggleDropdown('services')}>Services</span>
+            <ul className={`dropdown-menu ${openDropdown === 'services' ? 'show' : ''}`} >
               <li><NavLink to="/moredev">Development</NavLink></li>
               <li><NavLink to="/morebrand">Branding</NavLink></li>
               <li><NavLink to="/moredesign">Designs</NavLink></li>
@@ -77,13 +110,13 @@ function Header() {
             </ul>
           </li>
           <li className='dropdown'>
-            <span className='dropdown-toggle'>Solutions</span>
-            <ul className='dropdown-menu'>
-              <li><NavLink to="/products">Network solutions</NavLink></li>
-              <li><NavLink to="/products">Software solutions</NavLink></li>
-              <li><NavLink to="/products">Testing Solutions</NavLink></li>
-              <li><NavLink to="/products">Web Design</NavLink></li>
-              <li><NavLink to="/products">Domain-Registration</NavLink></li>
+            <span className='dropdown-toggle' onClick={() => toggleDropdown('solutions')}>Solutions</span>
+            <ul className={`dropdown-menu ${openDropdown === 'solutions' ? 'show' : ''}`} style={{ whiteSpace: 'nowrap' }}>
+              <li><NavLink to="/networksolution">Network solutions</NavLink></li>
+              <li><NavLink to="/softwaresolution">Software solutions</NavLink></li>
+              <li><NavLink to="/testingsolution">Testing Solutions</NavLink></li>
+              <li><NavLink to="/webdesign">Web Design</NavLink></li>
+              <li><NavLink to="/Domainregister">Domain-Registration</NavLink></li>
             </ul>
           </li>
           <li><NavLink to="/Careers" className={({ isActive }) => isActive ? 'active' : ''}>Careers</NavLink></li>
@@ -92,8 +125,8 @@ function Header() {
           {/* <Link to="/login" className="login-btn">login</Link> */}
           {user ? (
             <div>
-              
-            <Link to="/profile"> <FontAwesomeIcon icon={faUser} className='profile profile-head' /></Link>
+
+              <Link to="/profile"> <FontAwesomeIcon icon={faUser} className='profile profile-head' /></Link>
               <button onClick={handlelogout} className='btn btn-danger profile'>Signout</button>
             </div>
           ) :

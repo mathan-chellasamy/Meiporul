@@ -19,37 +19,67 @@ function Signup() {
         const status = response.data?.detail?.status;
         const message = response.data?.detail?.message;
         if (status === 'success') {
+
           const UserData = { username: username, full_name: full_name, email: email, password: password, }
 
           axios.post('https://api.meiporul.in/user_auth/create', UserData)
             .then(response => {
               console.log("your data", response.data)
-              setModalmessage("Welcome to Meiporul Technologies")
-              setModalmodel(true)
-              setusername('')
-              setfull_name('')
-              setemail('')
-              setpassword('')
+              const verifiedemail = email
+
+
+              axios.post('https://api.meiporul.in/user_auth/email-verification', { email: verifiedemail })
+                .then(response => {
+                  const verifiedstatus = response.data?.detail?.status_code;
+                  const verifiedmessage = response.data?.detail?.message;
+                  if (verifiedstatus === "200" && verifiedmessage === "Email has been queued for sending") {
+                    setModalmessage("Email Verification")
+
+
+                  } else {
+
+                    setModalmessage("Email verification failed")
+                  }
+                  setModalmodel(true);
+                  setusername('')
+                  setfull_name('')
+                  setemail('')
+                  setpassword('')
+                })
+                .catch(error => {
+                  console.error("Email verification error:", error);
+                  setModalmessage("Email verification failed. Please try again.");
+                  setModalmodel(true)
+
+                });
+
+
+
             })
             .catch(error => {
-              console.error("The error ", error)
-            })
+              console.error("The error ", error);
 
+
+              setModalmessage("Signup failed. Email may already be in use.");
+              setModalmodel(true);
+            });
 
         } else if (status === 'error' && message === "Username is already taken") {
-           setModalmessage("User already registered Please login")
-           setModalmodel(true)
+          setModalmessage("Username already in use, Try unique username or Please login")
+          setModalmodel(true)
         }
       })
       .catch(error => {
-        console.error("The error is", error)
-      })
-  
+        console.error("Username check error:", error);
+        setModalmessage("Unable to check username. Please try again.");
+        setModalmodel(true);
+      });
+
 
   }
   return (
     <>
-      <div className='d-flex justify-content-center align-items-center' style={{ height: "90vh" }}>
+      <div className='d-flex justify-content-center align-items-center' style={{ height: "90vh", paddingTop: "100px" }}>
         <form className='login-forms  rounded' onSubmit={handleSignup}>
           <div className=' text-center'>
             <h3>Signup</h3>
