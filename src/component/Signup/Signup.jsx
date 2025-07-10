@@ -25,37 +25,40 @@ function Signup() {
           axios.post('https://api.meiporul.in/user_auth/create', UserData)
             .then(response => {
               console.log("your data", response.data)
-              const verifiedemail = email
+              // const verifiedemail = email
 
 
-              axios.post('https://api.meiporul.in/user_auth/email-verification', { email: verifiedemail })
-                .then(response => {
-                  const verifiedstatus = response.data?.detail?.status_code;
-                  const verifiedmessage = response.data?.detail?.message;
-                  if (verifiedstatus === "200" && verifiedmessage === "Email has been queued for sending") {
-                    setModalmessage("Email Verification")
+              // axios.post('https://api.meiporul.in/user_auth/email-verification', { email: verifiedemail })
+              //   .then(response => {
+              //     const verifiedstatus = response.data?.detail?.status_code;
+              //     const verifiedmessage = response.data?.detail?.message;
+              //     if (verifiedstatus === "200" && verifiedmessage === "Email has been queued for sending") {
+              //       setModalmessage("Email Verification")
+              //       setModalmodel(true)
 
+              //     } else {
 
-                  } else {
-
-                    setModalmessage("Email verification failed")
-                  }
-                  setModalmodel(true);
+              //       setModalmessage("Email verification failed")
+              //       setModalmodel(true);
+              //     }
+                  setModalmessage("Welcome to Meiporul technologies")
+                  setModalmodel(true)
                   setusername('')
                   setfull_name('')
                   setemail('')
                   setpassword('')
+
                 })
-                .catch(error => {
-                  console.error("Email verification error:", error);
-                  setModalmessage("Email verification failed. Please try again.");
-                  setModalmodel(true)
+                // .catch(error => {
+                //   console.error("Email verification error:", error);
+                //   setModalmessage("Email verification failed. Please try again.");
+                //   setModalmodel(true)
 
-                });
+                // });
 
 
 
-            })
+             
             .catch(error => {
               console.error("The error ", error);
 

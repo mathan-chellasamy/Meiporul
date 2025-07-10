@@ -148,6 +148,11 @@ a {
   .text1 {
     font-size: 5vw;
   }
+   .Getprojectbtn{
+     padding: 0;
+     width: 125px;
+     margin-top: 8px;
+  }
 
 
 }
@@ -161,7 +166,7 @@ a {
   }
   .Getprojectbtn{
      padding: 0;
-     width: 100px;
+     width: 125px;
      margin-top: 2px;
   }
   .text1{
@@ -177,7 +182,7 @@ a {
   white-space: nowrap;
   position: absolute;
   top: 80%;
-  left: 2%;
+  left: 3%;
   background-color: #f8f7ff;
   z-index: 4;
   color: #0F143B;

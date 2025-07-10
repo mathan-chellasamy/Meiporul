@@ -18,7 +18,8 @@ function Header() {
   const navMenuRef = useRef(null);
   const location = useLocation();
   const { user, setUser } = useAuth();
-
+  const [Modalmessage, setModalmessage] = useState('')
+  const [Modalmodel, setModalmodel] = useState('')
   const [openDropdown, setOpenDropdown] = useState(null);
 
   const toggleDropdown = (menu) => {
@@ -50,8 +51,21 @@ function Header() {
   useEffect(() => {
     if (navMenuRef.current) {
       navMenuRef.current.classList.remove('show');
+
     }
+    setOpenDropdown(null);
   }, [location]);
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+
+      if (navMenuRef.current && !navMenuRef.current.contains(event.target)) {
+        navMenuRef.current.classList.remove('show');
+        setOpenDropdown(null);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, []);
   const handlelogout = () => {
     const userId = localStorage.getItem('userId');
     if (!userId) {
@@ -67,14 +81,17 @@ function Header() {
         if (status === "success" && message === "User logged out successfully") {
           localStorage.removeItem('userId');
           setUser(null);
-          alert("Thank you visiting , Log out successfully");
+          setModalmessage("Thank you for visiting , Logout successfully");
+          setModalmodel(true);
         } else {
-          alert("Unexpected response. Please try again.");
+          setModalmessage("Unexpected response. Please try again.");
+          setModalmodel(true)
         }
       })
       .catch(error => {
         console.error("The error is", error);
-        alert("Logout failed. Please try again.");
+        setModalmessage("Logout failed. Please try again.");
+        setModalmodel(true)
       });
   };
 
@@ -126,7 +143,7 @@ function Header() {
           {user ? (
             <div>
 
-              <Link to="/profile"> <FontAwesomeIcon icon={faUser} className='profile profile-head' /></Link>
+              {/* <Link to="/profile"> <FontAwesomeIcon icon={faUser} className='profile profile-head' /></Link> */}
               <button onClick={handlelogout} className='btn btn-danger profile'>Signout</button>
             </div>
           ) :
@@ -136,7 +153,29 @@ function Header() {
         </nav>
         <div className="hamburger" id="hamburger" onClick={handleHamburgerClick}>&#9776;</div>
       </div>
-    </div>
+      {Modalmodel && (
+        <div className='modal fade show d-block' tabIndex="-1" style={{ backgroundColor: 'rgba(0,0,0,0.5)' }}>
+          <div className='modal-dialog'>
+            <div className='modal-content'>
+              <div className='modal-header'>
+
+                <h3 className='modal-title'>Log out</h3>
+                <button className='btn-close' onClick={() => { setModalmodel(false) }}></button>
+              </div>
+              <div className='modal-body'>
+                <p>{Modalmessage}</p>
+              </div>
+              <div className='modal-footer'>
+                <button className='btn btn-danger' onClick={() => { setModalmodel(false) }}>Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+      )
+      }
+    </div >
   );
 }
 

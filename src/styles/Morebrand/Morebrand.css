@@ -30,3 +30,28 @@
   text-align: left;
   margin-bottom: 8px;
 }
+@media (max-width:768px) {
+  .brand-content p {
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: justify;
+  }
+  .brand-content ul li{
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: justify;
+  }
+}
+
+@media (max-width:480px) {
+  .brand-content p {
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 14px;
+  }
+   .brand-content ul li{
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: justify;
+  }
+}

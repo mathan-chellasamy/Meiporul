@@ -9,64 +9,66 @@ body {
 }
 
 .navbar {
-   display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding-right: 15px;
-    background: #f4f5f3;
-    position: fixed;
-    top: 0;
-    z-index: 1000;
-    width: 100%;
-    
-    
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 15px;
+  background: #f4f5f3;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+
+
 }
 
 .logo img {
-   height: 50px;
-    width: auto;
+  height: 50px;
+  width: auto;
 }
 
 .nav-menu {
- display: flex;
-    list-style: none;
-    margin-top: 15px;
-    gap: 20px;
+  display: flex;
+  list-style: none;
+  margin-top: 15px;
+  gap: 20px;
 }
 
 .nav-menu a {
- text-decoration: none;
-    color: #0F143B;
-    font-weight: 500;
-    transition: color 0.3s ease;
+  text-decoration: none;
+  color: #0F143B;
+  font-weight: 500;
+  transition: color 0.3s ease;
 }
 
 .nav-menu a:hover {
-   color: #00A100;
+  color: #00A100;
 }
 
- .login-btn {
- background-color: #00A100;
-    
-    border: none;
-    padding: 8px 16px;
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: bold;
-    margin-top: -7px;
+.login-btn {
+  background-color: #00A100;
+
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: -7px;
 
 }
-.login-btn:hover{
-    background-color: #0F143B;
-    
-  }
+
+.login-btn:hover {
+  background-color: #0F143B;
+
+}
 
 .hamburger {
   display: none;
   font-size: 1.5rem;
   cursor: pointer;
 }
-.login:hover{
+
+.login:hover {
   background-color: #0F143B;
 }
 
@@ -79,8 +81,9 @@ body {
     background: white;
     flex-direction: column;
     width: 100%;
-    text-align:center;
+    text-align: center;
     display: none;
+    
   }
 
   .nav-menu.show {
@@ -90,12 +93,16 @@ body {
   .hamburger {
     display: block;
   }
-  .nav-menu{
+
+  .nav-menu {
     margin-top: -15px;
-    
+
   }
-  .login-btn{margin-bottom: 5px;
+
+  .login-btn {
+    margin-bottom: 5px;
   }
+
   .dropdown {
     width: 100%;
   }
@@ -109,20 +116,25 @@ body {
     padding-left: 25px;
   }
 }
-
+@media (min-width:768px) and (max-width:1024px) {
+  .nav-menu{
+    gap: 10px;
+  }
+}
 
 .nav-menu li .active {
   color: #00A100;
 }
+
 .dropdown-menu {
   display: none;
   position: absolute;
-  top: 100%; 
-  left: 0;   
+  top: 100%;
+  left: 0;
   background-color: white;
   padding: 0;
   border-radius: 4px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   z-index: 999;
   list-style: none;
   min-width: 160px;
@@ -150,14 +162,17 @@ body {
   background-color: #f0f0f0;
   color: #00A100;
 }
-.profile{
+
+.profile {
   margin-right: 20px;
   margin-bottom: 10px;
 }
-.profile-head{
+
+.profile-head {
   color: #475847;
 }
-.profile-head:hover{
+
+.profile-head:hover {
   color: #00A100;
   cursor: pointer;
 }

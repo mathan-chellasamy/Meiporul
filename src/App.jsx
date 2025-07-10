@@ -76,7 +76,7 @@ function App() {
             <Route path='/moredev' element={<Moredevelopment />} />
             <Route path='/moremarket' element={<Moremarket />} />
             <Route path='/forgotpassword' element={<Forgotpassword/>}/>
-            <Route path='/profile' element={<Profile/>}/>
+            {/* <Route path='/profile' element={<Profile/>}/> */}
             <Route path='/apply' element={<Application/>}/>
             <Route path='/freshers' element={<Freshers/>}/>
             <Route path='/housewives' element={<WorkWomen/>}/>

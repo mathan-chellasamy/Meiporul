@@ -18,7 +18,7 @@ function Application() {
     const [position, setposition] = useState('')
     const [resume, setresume] = useState(null)
     const [date, setdate] = useState(formatDateUTC());
-    const fileInputref = useRef();
+    const fileInputref = useRef(); 
     const [Modalmessage, setModalmessage] = useState('')
     const [Modalmodel, setModalmodel] = useState('')
     const navigate = useNavigate()
