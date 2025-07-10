@@ -54,12 +54,12 @@ function Application() {
 
     }
     return (
-        <div style={{ paddingTop: "60px" }}>
+        <div style={{ paddingTop: "80px" }}>
             <div>
                 <h2>Join our Team</h2>
             </div >
             <div className='d-flex justify-content-center align-items-center p-3'>
-                <form className="border intern-forms rounded " style={{ height: "80vh", width: "450px", marginBottom: "100px" }} onSubmit={handleIntern}>
+                <form className="border intern-forms rounded " style={{  marginBottom: "100px" }} onSubmit={handleIntern}>
                     <div className='p-2'>
                         <label className='form-label intern-label' htmlFor='name' >Name</label>
                         <input type='text' id='name' className='form-control' placeholder='Enter Your name' value={name} onChange={(e) => { setname(e.target.value) }} required />

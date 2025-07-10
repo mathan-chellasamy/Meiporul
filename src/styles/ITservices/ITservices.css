@@ -29,16 +29,19 @@
 }
 @media (max-width: 768px) {
   .ITservices-content p {
-    margin-left: 20px; 
-    margin-right: 20px;
+  margin: auto;
     text-align: justify;
   }
 }
 
 @media (max-width: 480px) {
   .ITservices-content p {
-    margin-left: 10px;
-    margin-right: 10px;
+   margin: auto;
     font-size: 14px;
   }
+}
+@media (min-width:769px ) and (max-width:1024px) {
+   .ITservices-content p{
+    margin: auto;
+   }
 }
