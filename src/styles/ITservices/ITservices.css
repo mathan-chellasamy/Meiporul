@@ -27,3 +27,21 @@
   margin-top: 15px;
   margin-bottom: 20px;
 }
+@media (max-width: 768px) {
+  .ITservices-content p {
+  margin: auto;
+    text-align: justify;
+  }
+}
+
+@media (max-width: 480px) {
+  .ITservices-content p {
+   margin: auto;
+    font-size: 14px;
+  }
+}
+@media (min-width:769px ) and (max-width:1024px) {
+   .ITservices-content p{
+    margin: auto;
+   }
+}

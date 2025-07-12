@@ -30,3 +30,33 @@
   text-align: left;
   margin-bottom: 8px;
 }
+@media (max-width:768px) {
+  .design-content p {
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: justify;
+  }
+  .design-content ul li{
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: justify;
+  }
+}
+
+@media (max-width:480px) {
+  .design-content p {
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 14px;
+  }
+   .design-content ul li{
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: justify;
+  }
+}
+@media (min-width:769px ) and (max-width:1024px) {
+   .design-content p{
+    margin: auto;
+   }
+}

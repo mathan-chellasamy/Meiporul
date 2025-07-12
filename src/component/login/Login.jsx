@@ -9,51 +9,101 @@ import { useAuth } from '../Context/Context';
 function Login() {
     const [email, setemail] = useState('');
     const [password, setpassword] = useState('');
-    const {user,setUser} = useAuth()
+    const { user, setUser } = useAuth()
+    const [Modalmessage, setModalmessage] = useState('')
+    const [Modalmodel, setModalmodel] = useState(false)
+    const [errorMessage, setErrorMessage] = useState('');
     const navigate = useNavigate();
     const handleSubmit = (e) => {
         e.preventDefault()
         axios.post('https://api.meiporul.in/user_auth/login', { email: email, password: password })
+
             .then(response => {
-                console.log('Posted credentials')
-                setUser(null)
-                alert(`${email} is loged`)
+                console.log('Posted credentials', response.data)
+                const userId = response.data.detail.data.user_id;
+                localStorage.setItem('userId',userId)
+                console.log("userId saved  localStorage:", userId); 
+                setUser(response.data)
+                
+                setModalmessage("Welcome again");
+                setModalmodel(true);
                 setemail('')
                 setpassword('')
-                navigate('/')
+                
+
             })
             .catch(error => {
-                console.error('The error is', error)
-            })
+                if (error.response) {
+                    const status = error.response.status;
+                    const message = error.response.data?.detail || "Something went wrong";
+
+                    if (status === 401 || message.toLowerCase().includes("invalid")) {
+                        setModalmessage("Invalid email or password")
+                        setModalmodel(true)
+                        setErrorMessage("Invalid email or password");
+                    } else if (status === 500) {
+                        setErrorMessage("Server error. Please try again later.");
+                    } else {
+                        setErrorMessage(message);
+                    }
+                } else {
+                    setErrorMessage("Network error. Please check your connection.");
+                }
+            });
+
     };
 
 
     return (
         <>
-            <div className='d-flex justify-content-center align-items-center m-5' style={{ height: "85vh" }} >
-                <form className='login-forms d-flex justify-content-center align-items-center flex-column' style={{ height: "400px", width: "450px" }} onClick={handleSubmit}>
-                    <div className='m-3'>
+            <div className='d-flex justify-content-center align-items-center' style={{ height: "100vh" }} >
+                <form className='login-forms d-flex   flex-column' style={{ height: "400px", width: "450px" }} onSubmit={handleSubmit}>
+                    <div className=''>
                         <label className='form-label login-label' value={email} htmlFor='email'>Email</label>
-                        <input type='email' onChange={(e) => setemail(e.target.value)} id='email' value={email} className='form-control' placeholder='Enter your email' />
+                        <input type='email' onChange={(e) => setemail(e.target.value)} id='email' value={email} className='form-control' placeholder='Enter your email' required />
                     </div>
-                    <div className='m-3'>
+                    <div className=''>
                         <label className='form-label login-label' htmlFor='password' >Password</label>
-                        <input type='password' onChange={(e) => setpassword(e.target.value)} id='password' value={password} className='form-control' placeholder='Enter your password' />
+                        <input type='password' onChange={(e) => setpassword(e.target.value)} id='password' value={password} className='form-control' placeholder='Enter your password' required />
                     </div>
-                    <div className='m-3 '>
-                        <span className=''>Don't have a account ? </span><Link to="/signup" className='login-label'>Create new</Link>
+                    <div className='row align-items-center my-4'>
+                        <div className='col-6'>
+                            <p className='mb-0' style={{ fontSize: '14px' }}>
+                                Don't have an account? <Link to="/Signup" className='login-label'>Create New</Link>
+                            </p>
+                        </div>
+                        <div className='col-6 '>
+                            <p className='mb-0 d-flex justify-content-end' style={{ fontSize: '14px' }}>
+                                <Link to="/forgotpassword" className='login-label'>Forgot Password?</Link>
+                            </p>
+                        </div>
                     </div>
-                    <div className='login-buttons'>
-                        <button type='submit' className='btn btn-success'>Login</button>
-
+                    <div className='d-flex justify-content-center align-items-center my-3'>
+                        <button type='submit' className='btn btn-success'>Confirm</button>
                     </div>
-                    <div className='d-flex align-items-center justify-content-center'>
-                        <Link to="/home" className='mt-2 login-label'>home</Link>
+                    <div className='d-flex justify-content-center align-items-center my-2'>
+                        <Link to="/" className='login-label'>Home</Link>
                     </div>
-
-
-
                 </form>
+                {Modalmodel && (
+                    <div className="modal fade show d-block" tabIndex="-1" style={{ backgroundColor: 'rgba(0,0,0,0.5)' }}>
+                        <div className="modal-dialog">
+                            <div className="modal-content">
+                                <div className="modal-header">
+                                    <h5 className="modal-title">User Login</h5>
+                                    <button type="button" className="btn-close" onClick={() => {setModalmodel(false),navigate('/')}}></button>
+                                </div>
+                                <div className="modal-body">
+                                    <p>{Modalmessage}</p>
+                                </div>
+                                <div className="modal-footer">
+                                    <button type="button" className="btn btn-danger" onClick={() => { setModalmodel(false), navigate('/') }}>Close</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                )}
+
             </div>
 
         </>

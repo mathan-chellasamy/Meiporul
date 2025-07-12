@@ -27,3 +27,23 @@
   margin-top: 15px;
   margin-bottom: 20px;
 } 
+@media (max-width: 768px) {
+  .Mechanicalservices-content p {
+    margin-left: 20px; 
+    margin-right: 20px;
+    text-align: justify;
+  }
+}
+
+@media (max-width: 480px) {
+  .Mechanicalservices-content p {
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 14px;
+  }
+}
+@media (min-width:769px ) and (max-width:1024px) {
+   .Mechanicalservices-content p{
+    margin: auto;
+   }
+}

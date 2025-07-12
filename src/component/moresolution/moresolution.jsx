@@ -1,5 +1,6 @@
 import React from 'react'
 import '../../styles/moresolutionstyle/moresolution.css';
+import Footer from '../../utils/Footer/Footer';
 function moresolution() {
     return (
         <div>
@@ -27,6 +28,7 @@ function moresolution() {
             <p>Build and launch a top-notch wireless or wired network that suits your startup's specific needs, whether it's a remote-first, hybrid, or in-office workflow.</p>
             <p>From backend architecture to front-end deployment, everything we build is designed to scale. Whether it’s supporting 10 users or 10 million, our systems grow with demand.</p>
         </div>
+        <Footer/>
         </div>
     )
 }

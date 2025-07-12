@@ -17,23 +17,23 @@ function Footer() {
             </ul>
           </div>
           <div>
-            <h4>SERVICES</h4>
+            <h4><Link to="/services" style={{color:"#00A100"}}>SERVICES</Link></h4>
             <ul>
-              <li><Link to="/itServices">IT Services</Link></li>
-              <li><Link to="/civilService">CIVIL Services</Link></li>
-              <li><Link to="engineeringService">Engineering Services</Link></li>
-              <li><Link to="/mechService">Mechanical Services</Link></li>
-              <li><a href='#'>Others</a></li>
+              <li><Link to="/Itservice">IT Services</Link></li>
+              <li><Link to="/civilservice">CIVIL Services</Link></li>
+              <li><Link to="/Engineerservice">Engineering Services</Link></li>
+              <li><Link to='/mechanicalservices'>Mechanical Services</Link></li>
+              <li><Link to="/others">Others</Link></li>
             </ul>
           </div>
           <div>
-            <h4>SOLUTIONS</h4>
+            <h4><Link to="/solutions" style={{color:"#00A100"}}>SOLUTIONS</Link></h4>
             <ul>
-              <li><a href='Networksolutions'>Network Solutions</a></li>
-              <li><a href='Softwaresolutions'>Software Solutions</a></li>
-              <li><a href='Testingsolutions'>Testing Solutions</a></li>
-              <li><a href='Webdesigning'>Web Designing</a></li>
-              <li><a href='Domainregistration'>Domain Registration</a></li>
+              <li><Link to="/networksolution" >Network Solutions</Link></li>
+              <li><Link to="/softwaresolution">Software Solutions</Link></li>
+              <li><Link to="/testingsolution">Testing Solutions</Link></li>
+              <li><Link to="/webdesign">Web Designing</Link></li>
+              <li><Link to="/Domainregister">Domain Registration</Link></li>
             </ul>
           </div>
           <div>
