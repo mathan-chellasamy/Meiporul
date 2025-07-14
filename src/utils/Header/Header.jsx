@@ -107,18 +107,32 @@ function Header() {
           <li><NavLink to="/home" end className={({ isActive }) => isActive ? 'active' : ''}>Home</NavLink></li>
           <li><NavLink to="/About" className={({ isActive }) => isActive ? 'active' : ''}>About</NavLink></li>
           <li className='dropdown'>
-            <span className='dropdown-toggle' onClick={() => toggleDropdown('products')}>
+            <p className='dropdown-toggle' onClick={() => toggleDropdown('products')}><NavLink to="/products">
               Products
-            </span>
+            </NavLink></p>
             <ul className={`dropdown-menu ${openDropdown === 'products' ? 'show' : ''}`}>
-              <li><NavLink to="/products">Aedan</NavLink></li>
-              <li><NavLink to="/products">Thiruulla</NavLink></li>
-              <li><NavLink to="/products">Digital Twin</NavLink></li>
+              <li><NavLink
+                to="/products#aedan"
+                className={({ isActive }) =>
+                  `Header-dropdown-products ${isActive ? 'not-active' : ''}`
+                }
+              >
+                Aedan
+              </NavLink></li>
+              <li><NavLink
+                to="/products#aedan"
+                className={({ isActive }) =>
+                  `Header-dropdown-products ${isActive ? 'not-active' : ''}`
+                }
+              >
+                Thiruula
+              </NavLink></li>
+              <li><NavLink to="/products#digitaltwin" className={({isActive})=>`Header-dropdown-products ${isActive?'not-active':''}`}>Digital Twin</NavLink></li>
             </ul>
           </li>
 
           <li className='dropdown'>
-            <span className='dropdown-toggle' onClick={() => toggleDropdown('services')}>Services</span>
+            <p className='dropdown-toggle' onClick={() => toggleDropdown('services')}><NavLink to="/services">Services</NavLink></p>
             <ul className={`dropdown-menu ${openDropdown === 'services' ? 'show' : ''}`} >
               <li><NavLink to="/moredev">Development</NavLink></li>
               <li><NavLink to="/morebrand">Branding</NavLink></li>
@@ -127,11 +141,11 @@ function Header() {
             </ul>
           </li>
           <li className='dropdown'>
-            <span className='dropdown-toggle' onClick={() => toggleDropdown('solutions')}>Solutions</span>
+            <p className='dropdown-toggle' onClick={() => toggleDropdown('solutions')}><NavLink to="/solutions">Solutions</NavLink></p>
             <ul className={`dropdown-menu ${openDropdown === 'solutions' ? 'show' : ''}`} style={{ whiteSpace: 'nowrap' }}>
-              <li><NavLink to="/networksolution">Network solutions</NavLink></li>
-              <li><NavLink to="/softwaresolution">Software solutions</NavLink></li>
-              <li><NavLink to="/testingsolution">Testing Solutions</NavLink></li>
+              <li><NavLink to="/networksolution">Network solution</NavLink></li>
+              <li><NavLink to="/softwaresolution">Software solution</NavLink></li>
+              <li><NavLink to="/testingsolution">Testing Solution</NavLink></li>
               <li><NavLink to="/webdesign">Web Design</NavLink></li>
               <li><NavLink to="/Domainregister">Domain-Registration</NavLink></li>
             </ul>
@@ -159,14 +173,14 @@ function Header() {
             <div className='modal-content'>
               <div className='modal-header'>
 
-                <h3 className='modal-title'>Log out</h3>
+                {/* <h3 className='modal-title'>Log out</h3> */}
                 <button className='btn-close' onClick={() => { setModalmodel(false) }}></button>
               </div>
               <div className='modal-body'>
                 <p>{Modalmessage}</p>
               </div>
               <div className='modal-footer'>
-                <button className='btn btn-danger' onClick={() => { setModalmodel(false) }}>Close</button>
+                <button className='btn btn-success ' onClick={() => { setModalmodel(false) }}>Close</button>
               </div>
             </div>
           </div>

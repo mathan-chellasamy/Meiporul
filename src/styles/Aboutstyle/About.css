@@ -7,16 +7,24 @@
 
 
 .about {
-    width: 100%;
+    /* width: 100%;
     height: auto;
     object-fit: cover;
+    margin-top: 50px; */
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: cover;
     margin-top: 50px;
+    background-position: center;
 }
 
 h2 {
     text-align: center;
     color: #475847;
     margin: 40px;
+    font-family: "Marcellus", serif;
+    font-weight: bold;
 }
 
 .about-container {
@@ -28,13 +36,17 @@ h2 {
 
 
 .about-card {
-    
-    border: 2px solid #0F143B;
+
+    /* border: 2px solid #0F143B; */
     border-radius: 10px;
-    width: 350px;
+    width: 400px;
     padding: 20px;
     text-align: center;
     transition: transform 0.3s;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
 }
 
 .about-card:hover {
@@ -42,37 +54,44 @@ h2 {
 }
 
 .about-card img {
-   
-    width: 100px;
+
+    width: 150px;
     height: auto;
     margin-bottom: 10px;
-    
+
 }
 
 .about-card h3 {
     color: #475847;
     margin-bottom: 10px;
+    font-family: "Space Grotesk", serif;
 }
 
 .about-card p {
     color: #0F143B;
     font-size: 16px;
-   
+    font-family: "Inter", sans-serif;
+    text-align: justify;
+
 }
-.values{
+
+.values {
     width: 100%;
     height: auto;
 }
+
 .values img {
-    width: 130px;
+    width: 160px;
     height: auto;
-    margin-bottom: 10px;
-    margin-top: 20px;
+    margin-bottom: 80px;
+    margin-top: 40px;
 }
-.values h3{
+
+.values h3 {
     margin-top: 30px;
 }
-.about-para{
+
+.about-para {
     width: 90%;
     margin: 0 auto;
     text-align: justify;
@@ -81,7 +100,7 @@ h2 {
     line-height: 1.5;
 }
 
-.about-para p{
+.about-para p {
     text-indent: 20px;
     text-align: justify;
     margin-bottom: 20px;
@@ -94,6 +113,14 @@ h2 {
         width: 90%;
     }
 
+    .about-card p {
+        margin: auto;
+    }
+
+    .about-para {
+        margin: auto;
+    }
+
 }
 
 @media (max-width: 480px) {
@@ -101,5 +128,13 @@ h2 {
     .about-card {
         width: 90%;
         text-align: center;
+    }
+
+    .about-card p {
+        margin: auto;
+    }
+
+    .about-para {
+        margin: auto;
     }
 }

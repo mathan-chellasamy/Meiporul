@@ -2,7 +2,9 @@ import React from 'react';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import { Link, Route } from 'react-router-dom';
 import Footer from '../../utils/Footer/Footer';
-
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faEnvelope } from '@fortawesome/free-solid-svg-icons';
+import '../../styles/PositionStyle/PositionStyle.css'; 
 function Positions() {
   const jobData = [{ Position: "Junior Software Developer-BE", Location: "Remote", Posting_Date: "14/6/2025", Experience: "2024,2025 Freshers", Vacancies: "3", route: "/jobdescbe" }
     , { Position: "Junior Software Developer-FE", Location: "Remote", Posting_Date: "14/6/2025", Experience: "2024,2025 Freshers", Vacancies: "3", route: "/jobdescfe" }
@@ -47,9 +49,13 @@ function Positions() {
         <div className='d-flex justify-content-center align-items-center'>
           <Link to="/careers" className='btn btn-success'>Back to Careers</Link>
         </div>
-        <div className='d-flex justify-content-center align-items-center flex-column m-4 p-4 rounded' style={{ backgroundColor: "#57cc99" }}>
-          <p style={{ color: "#6f1d1b" }}>Drop Your Resume here</p>
-          <a href="mailto:techmeiporul@gmail.com" style={{ textDecoration: "none" }}>techmeiporul@gmail.com</a>
+        {/* <div className='d-flex justify-content-center align-items-center flex-column m-4 p-4 rounded drop-resume' style={{ backgroundColor: "#ffffff"}}>
+          <p style={{ color:"#0a844bff" }}>Drop Your Resume to our mail</p>
+          <button className='btn btn-success'><a href="mailto:techmeiporul@gmail.com" style={{ textDecoration: "none",color:"#ffffff" }}> <FontAwesomeIcon icon={faEnvelope} /> techmeiporul@gmail.com</a></button>
+        </div> */}
+        <div className='d-flex justify-content-center align-items-center flex-column card m-3 p-5' style={{ backgroundColor:'#198754', fontSize: "20px" }}>
+          <p className="text-center drop-resume" style={{ color: "#ffffff" }}>Drop Your Resume here</p>
+           <a href="mailto:techmeiporul@gmail.com"style={{color:"#ffffff"}}><FontAwesomeIcon icon={faEnvelope} />  techmeiporul@gmail.com</a>
         </div>
       </div>
       {/*Mobile responsive*/}
@@ -67,7 +73,7 @@ function Positions() {
         ))}
         <div className='d-flex justify-content-center align-items-center flex-column card m-3 p-5' style={{ backgroundColor:'#57cc99', fontSize: "20px" }}>
           <p className="text-center" style={{ color: "#6f1d1b" }}>Drop Your Resume here</p>
-          <a href="mailto:techmeiporul@gmail.com" style={{ textDecoration: "none", color: "white" }}>techmeiporul@gmail.com</a>
+          <a href="mailto:techmeiporul@gmail.com" style={{ textDecoration: "none", color: "white", }}>techmeiporul@gmail.com</a>
         </div>
       </div>
       <Footer/>

@@ -1,5 +1,5 @@
 import React from "react";
-import domainregistration from '../../assets/Domainregistration.jpg'; 
+import domainregistration from '../../assets/Domainregistration.png'; 
 import '../../styles/Domainregistration/Domainregistration.css'; 
 import Footer from "../../utils/Footer/Footer";
 

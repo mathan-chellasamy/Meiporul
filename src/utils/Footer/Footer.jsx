@@ -1,6 +1,10 @@
 import React from 'react'
 import '../../styles/Footerstyle/Footer.css';
-import {Link} from 'react-router-dom';
+import { Link } from 'react-router-dom';
+import { faEnvelope } from '@fortawesome/free-solid-svg-icons';
+import { faGlobe } from '@fortawesome/free-solid-svg-icons';
+import { faLinkedin } from '@fortawesome/free-brands-svg-icons';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 function Footer() {
   return (
     <div>
@@ -17,7 +21,7 @@ function Footer() {
             </ul>
           </div>
           <div>
-            <h4><Link to="/services" style={{color:"#00A100"}}>SERVICES</Link></h4>
+            <h4><Link to="/services" style={{ color: "#3be73b" }}>SERVICES</Link></h4>
             <ul>
               <li><Link to="/Itservice">IT Services</Link></li>
               <li><Link to="/civilservice">CIVIL Services</Link></li>
@@ -27,7 +31,7 @@ function Footer() {
             </ul>
           </div>
           <div>
-            <h4><Link to="/solutions" style={{color:"#00A100"}}>SOLUTIONS</Link></h4>
+            <h4><Link to="/solutions" style={{ color: "#3be73b" }}>SOLUTIONS</Link></h4>
             <ul>
               <li><Link to="/networksolution" >Network Solutions</Link></li>
               <li><Link to="/softwaresolution">Software Solutions</Link></li>
@@ -42,10 +46,15 @@ function Footer() {
               <li><Link to="/products">Aeden</Link></li>
               <li><Link to="/products">Thiruula</Link></li>
               <li><Link to="/products">Digital Twin</Link></li>
-              
+
             </ul>
           </div>
         </div>
+        {/* <div className='d-flex justify-content-center align-items-center footer-icon-contact' style={{}}>
+          <FontAwesomeIcon icon={faEnvelope} style={{height:"25px"}}/>
+          <FontAwesomeIcon icon={faGlobe} style={{height:"25px"}}/>
+          <FontAwesomeIcon icon={faLinkedin} style={{height:"25px"}}/>
+        </div> */}
         <p className="copyright">All Rights Reserved by Meiporul Technologies © 2025.</p>
       </footer>
     </div>

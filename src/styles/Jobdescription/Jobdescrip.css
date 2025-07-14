@@ -1,6 +1,12 @@
 .textjob{
     color:black;
     text-decoration: none;
+    text-align: justify;
+}
+@media (min-width:468px) and (max-width:768px) {
+    .textjob{
+        text-align: center;
+        
+    }
     
 }
-

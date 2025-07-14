@@ -1,0 +1,10 @@
+.drop-resume{
+    text-align: center;
+    width: 100%;
+    margin: 0 auto;
+}
+@media (min-width:468px) and (max-width:1024px) {
+    .drop-resume{
+        text-align: center;
+    }
+}

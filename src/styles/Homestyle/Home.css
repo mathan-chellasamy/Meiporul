@@ -4,7 +4,7 @@
   justify-content: center;
   padding: 20px;
   gap: 30px;
-  
+
 }
 
 .service-container {
@@ -17,7 +17,7 @@
 }
 
 .service-box {
-  border: 0.5px solid #0F143B;
+  /* border: 0.5px solid #0F143B; */
   padding: 20px;
   display: flex;
   width: 550px;
@@ -25,6 +25,12 @@
   align-items: center;
   background: #fff;
   border-radius: 20px;
+  box-shadow: 0 0 5px rgb(184, 212, 212),
+    0 0 10px rgb(222, 231, 231),
+    0 0 20px rgb(222, 231, 231),
+    0 0 40px rgb(222, 231, 231),
+    0 0 80px rgb(222, 231, 231);
+  ;
 }
 
 /*.read-more {
@@ -41,6 +47,9 @@
   font-size: larger;
   margin-bottom: 20px;
   color: #475847;
+  font-family: "Space Grotesk", serif;
+  color: #0F143B;
+  font-weight: bold;
 }
 
 .service-box p {
@@ -48,7 +57,7 @@
   font-size: 16px;
   text-indent: 20px;
   line-height: 1.5;
-
+  font-family: "Inter", sans-serif;
 
 }
 
@@ -88,17 +97,40 @@ a {
     flex-direction: column;
     align-items: flex-start;
   }
+  .service-box p{
+    text-align: justify;
+    margin: auto;
+  }
+  .service-box img{
+    margin: auto;
+  }
+    .home {
+    max-height: 300px;
+    object-fit: cover;
+    margin-top: 0;
+  }
 }
 
 
-.image-container {
+/* .image-container {
   position: relative;
-
+  
   display: flex;
   justify-content: flex-start;
   align-items: center;
- 
+
+} */
+ .image-container {
+  position: relative;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 400px;
+  overflow: hidden;
+  margin-top: 0; 
+  padding-top: 0;
 }
+
 
 .text {
   position: absolute;
@@ -114,6 +146,7 @@ a {
     0 0 20px rgb(184, 212, 212),
     0 0 40px rgb(184, 212, 212),
     0 0 80px rgb(184, 212, 212);
+  font-family: "Marcellus", serif;
 }
 
 .text1 {
@@ -131,15 +164,19 @@ a {
     0 0 20px rgb(184, 212, 212),
     0 0 40px rgb(184, 212, 212),
     0 0 80px rgb(184, 212, 212);
+  font-family: "Marcellus", serif;
 }
 
 .home {
   width: 100%;
   height: auto;
-  object-fit:cover;
+  max-height: 500px;
+  object-fit: cover;
   margin-top: 50px;
-  
+  background-position: center;
+
 }
+
 
 
 @media (max-width: 768px) {
@@ -148,10 +185,11 @@ a {
   .text1 {
     font-size: 5vw;
   }
-   .Getprojectbtn{
-     padding: 0;
-     width: 125px;
-     margin-top: 8px;
+
+  .Getprojectbtn {
+    padding: 0;
+    width: 125px;
+    margin-top: 8px;
   }
 
 
@@ -162,20 +200,25 @@ a {
   .text,
   .text1 {
     font-size: 6vw;
-    
+
   }
-  .Getprojectbtn{
-     padding: 0;
-     width: 125px;
-     margin-top: 2px;
+
+  .Getprojectbtn {
+    padding: 0;
+    width: 125px;
+    margin-top: 2px;
   }
-  .text1{
+
+  .text1 {
     padding-top: 15px;
+  }
+  .home{
+    margin-top: 0;
   }
 
 }
 
-.Getprojectbtn{
+.Getprojectbtn {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -186,20 +229,47 @@ a {
   background-color: #f8f7ff;
   z-index: 4;
   color: #0F143B;
-  box-shadow:  0 0 5px rgb(184, 212, 212),
+  box-shadow: 0 0 5px rgb(184, 212, 212),
     0 0 10px rgb(184, 212, 212),
     0 0 20px rgb(184, 212, 212),
     0 0 40px rgb(184, 212, 212),
-    0 0 80px rgb(184, 212, 212);;
+    0 0 80px rgb(184, 212, 212);
+  ;
 }
 
-.Getprojectbtn:hover{
+.Getprojectbtn:hover {
   color: white;
-   box-shadow:  0 0 5px rgb(184, 212, 212),
+  box-shadow: 0 0 5px rgb(184, 212, 212),
     0 0 10px rgb(184, 212, 212),
     0 0 20px rgb(184, 212, 212),
     0 0 40px rgb(184, 212, 212),
-    0 0 80px rgb(184, 212, 212);;
-    background-color: #05668d;
+    0 0 80px rgb(184, 212, 212);
+  ;
+  background-color: #05668d;
 
+}
+.home-logo-meiporul {
+  position: absolute;
+  height: 100px;
+  width: 100px;
+  top: 24%;
+  left: 13%;
+}
+
+@media (max-width: 768px) {
+  .home-logo-meiporul {
+    height: 60px;
+    width: 60px;
+    top: 25%;
+    left: 12%;
+  }
+}
+
+@media (max-width: 468px) {
+  .home-logo-meiporul {
+    height: 40px;
+    width: 40px;
+    top: 30%;
+    left: 15%;
+  }
 }

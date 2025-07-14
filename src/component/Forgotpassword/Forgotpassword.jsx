@@ -3,7 +3,7 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import '../../styles/ForgotpasswordStyle/ForgotPassword.css';
 import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
-
+import forgotpassBackground from '../../assets/LoginSignup.jpg';
 function Forgotpassword() {
   const [email, setemail] = useState('');
   const [password, setpassword] = useState('');
@@ -52,6 +52,14 @@ function Forgotpassword() {
   };
 
   return (
+    <div   style={{
+                paddingTop: "80px",
+                backgroundImage: `url(${forgotpassBackground})`,
+                backgroundAttachment: "fixed",
+                backgroundRepeat: "no-repeat",
+                backgroundSize: "cover",
+                height:"100vh",
+            }} className='Login-background'>
     <div style={{ height: '100vh' }} className="d-flex justify-content-center align-items-center">
       <form
         className="d-flex flex-column border forgotpassword-form"
@@ -110,6 +118,7 @@ function Forgotpassword() {
       )}
 
 
+    </div>
     </div>
 
   );

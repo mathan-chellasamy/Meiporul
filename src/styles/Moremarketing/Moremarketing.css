@@ -4,12 +4,12 @@
     box-sizing: border-box;
     font-family: 'Inter', sans-serif;
 }
-.market-img {
+/* .market-img {
   width: 100%;
   height: 510px;
   object-fit: cover;
   
-}
+} */
 .market-content {
   flex: 1; 
   margin-left: 20px;
@@ -24,7 +24,7 @@
   color: #0F143B;
  text-align: justify;
   margin: 0 0  10px;
-  margin-left: 150px;
+ margin: auto;
 }
 .market-content ul li{
   margin-left: 180px;
@@ -60,4 +60,44 @@
    .market-content p{
     margin: auto;
    }
+}
+.more-market-marketing {
+  font-family: ""Space Grotesk", serif";
+  font-style: italic;
+  font-weight: bold;
+}
+.more-market-marketing-list{
+  font-family: "inter",sans-serif;
+  font-style: normal;
+  font-weight: normal;
+}
+.market-img {
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: cover;
+  margin-top: 50px;
+  background-position: center;
+}
+
+.marketing-image {
+  width: 100%;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .market-img {
+    max-height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .market-img {
+    max-height: 200px;
+  }
+}
+.more-market-marketing-head{
+  font-size: 30px;
+  font-family: "Marcellus",serif;
+  font-style: italic;
 }

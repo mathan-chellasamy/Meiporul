@@ -10,7 +10,7 @@ function Jobdescmobile() {
       className="container-fluid"
       style={{
         paddingTop: "100px",
-       backgroundColor:"#f1faee",
+       backgroundColor:"#fffff",
         minHeight: "100vh"
       }}
     >
