@@ -3,6 +3,7 @@ import '../../styles/LoginStyle/Login.css'
 import { Link } from 'react-router-dom';
 import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
+import Signupback from '../../assets/LoginSignup.jpg';
 function Signup() {
   const [username, setusername] = useState('')
   const [full_name, setfull_name] = useState('')
@@ -41,24 +42,24 @@ function Signup() {
               //       setModalmessage("Email verification failed")
               //       setModalmodel(true);
               //     }
-                  setModalmessage("Welcome to Meiporul technologies")
-                  setModalmodel(true)
-                  setusername('')
-                  setfull_name('')
-                  setemail('')
-                  setpassword('')
+              setModalmessage("Welcome to Meiporul technologies")
+              setModalmodel(true)
+              setusername('')
+              setfull_name('')
+              setemail('')
+              setpassword('')
 
-                })
-                // .catch(error => {
-                //   console.error("Email verification error:", error);
-                //   setModalmessage("Email verification failed. Please try again.");
-                //   setModalmodel(true)
+            })
+            // .catch(error => {
+            //   console.error("Email verification error:", error);
+            //   setModalmessage("Email verification failed. Please try again.");
+            //   setModalmodel(true)
 
-                // });
+            // });
 
 
 
-             
+
             .catch(error => {
               console.error("The error ", error);
 
@@ -81,8 +82,15 @@ function Signup() {
 
   }
   return (
-    <>
-      <div className='d-flex justify-content-center align-items-center' style={{ height: "90vh", paddingTop: "100px" }}>
+    <div    style={{
+                
+                backgroundImage: `url(${Signupback})`,
+                backgroundAttachment: "fixed",
+                backgroundRepeat: "no-repeat",
+                backgroundSize: "cover",
+                height:"100vh",
+            }} className='Login-background'>
+      <div className='d-flex justify-content-center align-items-center' style={{ height: "90vh", paddingTop: "150px" }}>
         <form className='login-forms  rounded' onSubmit={handleSignup}>
           <div className=' text-center'>
             <h3>Signup</h3>
@@ -104,10 +112,10 @@ function Signup() {
             <input type="password" className='form-control' id="create-password" value={password} placeholder='Enter password' onChange={(e) => setpassword(e.target.value)} required />
           </div>
           <div className='d-flex justify-content-center align-items-center' style={{ height: "10vh" }}>
-            <button type='submit' className='btn rounded-pill btn-success'>Confirm</button>
+            <button type='submit' className='btn rounded-pill btn-success'>Signup</button>
           </div>
-          <div className='d-flex justify-content-center align-items-center'>
-            <Link to="/login" className='text-decoration-none Login Signup-label'>Login</Link>
+          <div className='d-flex justify-content-center align-items-center position-relative mt-2'>
+            <p className='position-absolute start-0 ' style={{whiteSpace:"nowrap"}}>Already have an account  <Link to="/login" className='text-decoration-none Login Signup-label'>Login</Link></p>
           </div>
         </form>
       </div>
@@ -117,7 +125,7 @@ function Signup() {
             <div className='modal-content'>
               <div className='modal-header'>
 
-                <h3 className='modal-title'>New User</h3>
+                {/* <h3 className='modal-title'>New User</h3> */}
                 <button className='btn-close' onClick={() => { setModalmodel(false); navigate('/login'); }}></button>
 
 
@@ -126,14 +134,14 @@ function Signup() {
                 <p className=''>{Modalmessage}</p>
               </div>
               <div className='modal-footer'>
-                <button className='btn-danger' onClick={() => { setModalmodel(false); navigate('/login'); }} >Close</button>
+                <button className='btn btn-success' onClick={() => { setModalmodel(false); navigate('/login'); }} >Close</button>
               </div>
             </div>
           </div>
         </div>
       )}
 
-    </>
+    </div>
   )
 }
 

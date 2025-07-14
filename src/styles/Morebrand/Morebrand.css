@@ -23,7 +23,7 @@
   color: #0F143B;
  text-align: justify;
   margin: 0 0  10px;
-  margin-left: 150px;
+  margin: auto;
 }
 .brand-content ul li{
   margin-left: 180px;
@@ -59,4 +59,21 @@
    .brand-content p{
     margin: auto;
    }
+}
+.more-brand-section-head{
+   font-family: 'Raleway', sans-serif;
+   font-size: 25px;
+    font-style: italic;
+
+}
+.more-brand-paragraph{
+  font-family: 'Open Sans', sans-serif;
+  font-weight: bold;
+  font-style: italic;
+}
+.more-brand-intersection{
+  font-family: 'Open Sans', sans-serif;
+  font-weight: bold;
+  font-style: italic;
+  
 }

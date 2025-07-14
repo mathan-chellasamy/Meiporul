@@ -9,19 +9,19 @@ import Footer from '../../utils/Footer/Footer';
 import 'bootstrap/dist/css/bootstrap.min.css'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {faCircleRight  } from '@fortawesome/free-solid-svg-icons';
-
+import  logoHome from '../../assets/logo.png'
 function Home() {
   return (
     <div>
       <div className='image-container'>
 
         <img src={home} className='home' alt="home" />
-
+        <img src={logoHome} className='home-logo-meiporul' alt="meiporullogo"/>
         <div className='text'>MEIPORUL </div>
         <div className='text1'>TECHNOLOGIES </div>
-        <div className='Getproject-wrapper'>
+        {/* <div className='Getproject-wrapper'>
           <button className='btn Getprojectbtn rounded '>Get a Project<FontAwesomeIcon icon={faCircleRight } style={{ marginLeft: '8px' }} /></button>
-        </div>
+        </div> */}
 
       </div>
       <section className="services-home">

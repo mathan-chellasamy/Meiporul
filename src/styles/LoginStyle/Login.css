@@ -4,21 +4,29 @@
     border: 1px solid rgba(255, 255, 255, 0.2);
     box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
     padding: 2rem;
-    width:500px;
-    
+    width: 500px;
+    background-color: white;
 
 }
 
-.login-label{
+
+.login-label {
     color: #008000;
 }
-.Signup-label{
+
+.Signup-label {
     color: #008000;
 }
-.login-buttons{
+
+.login-buttons {
     display: flex;
-    justify-content:center;
+    justify-content: center;
     align-items: center;
-  
-    width:300px;
+
+    width: 300px;
+}
+@media (min-width:468px) and (max-width:1024px) {
+    .Login-Otherbtn{
+        white-space: nowrap;
+    }
 }

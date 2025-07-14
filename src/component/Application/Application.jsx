@@ -87,7 +87,7 @@ function Application() {
 
                     </div>
                     <div className='p-2 d-flex justify-content-center align-items-center'>
-                        <Link to="/positions" className='btn' style={{ backgroundColor: "#57cc99" }}>View Positions</Link>
+                        <Link to="/positions" className='btn btn-success' >View Positions</Link>
 
                     </div>
                 </form>

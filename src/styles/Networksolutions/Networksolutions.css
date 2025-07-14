@@ -23,10 +23,11 @@
 .Networksolutions-content p {
   color: #0F143B;
  text-align: justify;
-  margin: 0 0  10px;
+  /* margin: 0 0  10px;
   margin-left: 150px;
   margin-top: 15px;
-  margin-bottom: 20px;
+  margin-bottom: 20px; */
+  margin: auto;
 }
 @media (max-width: 768px) {
   .Networksolutions-content p {

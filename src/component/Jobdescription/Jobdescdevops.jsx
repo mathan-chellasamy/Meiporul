@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 import Footer from '../../utils/Footer/Footer';
 function Jobdescdevops() {
   return (
-    <div className='container-fluid ' style={{  backgroundColor:"#f1faee", minHeight: "100vh", paddingTop: "100px" }}>
+    <div className='container-fluid ' style={{   minHeight: "100vh", paddingTop: "100px" }}>
       <div className='container'>
         <h1 className='text-center text-dark mb-3'>Job Description</h1>
         <h2 className='text-center text-dark'>DevOps Engineer</h2>

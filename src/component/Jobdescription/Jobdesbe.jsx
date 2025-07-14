@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom'
 import Footer from '../../utils/Footer/Footer';
 function Jobdesbe() {
     return (
-        <div className='container-fluid' style={{ paddingTop: "100px", backgroundColor:"#f1faee", minHeight: "100vh" }}>
+        <div className='container-fluid' style={{ paddingTop: "100px", minHeight: "100vh" }}>
             <div className='row justify-content-center'>
                 <h1 className='text-center text-dark mb-3'>Job Description</h1>
                 <h2 className='text-center text-dark'>Junior Software Developers - Backend</h2>

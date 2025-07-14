@@ -7,8 +7,11 @@
 
 .dev-img {
   width: 100%;
-  height: 510px;
+  height: auto;
+  max-height: 500px;
   object-fit: cover;
+  margin-top: 50px;
+  background-position: center;
 
 }
 
@@ -28,7 +31,7 @@
   color: #0F143B;
   text-align: justify;
   margin: 0 0 10px;
-  margin-left: 150px;
+ margin: auto;
 }
 
 .dev-content ul li {
@@ -66,4 +69,13 @@
    .dev-content p{
     margin: auto;
    }
+}
+.develop-section-head{
+  font-family:  'Raleway', sans-serif;
+  font-weight: bold;
+}
+.why-meiporul{
+  font-family: "Marcellus",serif;
+  font-size: 30px;
+  font-style: italic;
 }

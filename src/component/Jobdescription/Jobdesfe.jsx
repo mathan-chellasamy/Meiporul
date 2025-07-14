@@ -5,7 +5,7 @@ import {Link} from 'react-router-dom'
 import Footer from '../../utils/Footer/Footer';
 function Jobdesfe() {
     return (
-        <div className='container-fluid' style={{ paddingTop: "100px",  backgroundColor:"#f1faee", minHeight: "100vh" }}>
+        <div className='container-fluid' style={{ paddingTop: "100px", minHeight: "100vh" }}>
             <div className='container'>
                 <div className='row justify-content-center'>
                     <div className='col-12 col-md-10 col-lg-8'>

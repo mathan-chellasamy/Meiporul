@@ -1,45 +1,79 @@
-body{
+body {
     margin: 0;
     padding: 0;
     font-family: 'inter', 'san-sriff';
 
 }
-.career{
-    
+
+/* .career {
+
     max-width: 100%;
     height: auto;
     object-fit: cover;
     margin-top: 50px;
     opacity: 0.9;
-   
-}
 
-.career-container{
+} */
+
+.career-container {
     width: 100%;
     max-width: 1300px;
-    margin-left: 40px;
+    margin: auto;
     padding: 10px 20px;
-    
-    
+
+
 }
-h2{
-    
+
+h2 {
+
     color: #475847;
     text-align: center;
 }
-.career-container p{
-    
+
+.career-container p {
+
     margin-bottom: 20px;
     color: #0F143B;
     line-height: 1.5;
-    text-align: justify ;
+    text-align: justify;
 }
-strong{
+
+strong {
     margin-left: 30px;
 }
+
 @media (max-width: 1200px) {
-      p {
+    p {
         text-align: center;
         margin-right: 50px;
-      }
     }
+    .career-container p{
+        margin: auto;
+    }
+}
+.careerimage-container{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+ 
+}
+.career {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  margin-top: 50px;
+  opacity: 0.9;
+}
+
+.careerimage-container {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .career {
+    max-height: 250px;
+  }
+}

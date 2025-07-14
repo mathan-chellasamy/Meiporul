@@ -1,5 +1,5 @@
 import React from 'react'; 
-import mechanicalservices from '../../assets/Mechanicalservices.jpg'; 
+import mechanicalservices from '../../assets/Mechanicalservices2.jpg'; 
 import '../../styles/Mechanicalservices/Mechanicalservices.css'; 
 import Footer from '../../utils/Footer/Footer';
 

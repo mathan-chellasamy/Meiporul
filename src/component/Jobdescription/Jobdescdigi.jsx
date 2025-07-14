@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom'
 import Footer from '../../utils/Footer/Footer';
 function Jobdescdigi() {
     return (
-        <div className='container-fluid' style={{ paddingTop: "100px", backgroundColor:"#f1faee", minheight: "100vh" }}>
+        <div className='container-fluid' style={{ paddingTop: "100px",  minheight: "100vh" }}>
             <div className='row justify-content-center'>
                 <h1 className='text-center text-dark mb-3'>Job Description</h1>
                 <h2 className='text-center text-dark'>Digital Marketing AI/ML</h2>

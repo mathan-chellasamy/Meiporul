@@ -41,6 +41,7 @@ import Others from './component/Others/Others';
 import Softwaresolutions from './component/Softwaresolutions/Softwaresolutions';
 import Testingsolutions from './component/Testingsolutions/Testingsolutions';
 import Webdesigning from './component/Webdesigning/Webdesigning';
+import FadeInSection from './component/FadeInSection/FadeInSection';
 
 
 
@@ -91,7 +92,7 @@ function App() {
             <Route path="/softwaresolution" element={<Softwaresolutions/>}/>
             <Route path="/testingsolution" element={<Testingsolutions/>}/>
             <Route path="/webdesign" element={<Webdesigning/>}/>
-
+           
 
           </Routes>
 

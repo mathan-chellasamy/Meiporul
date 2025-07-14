@@ -6,8 +6,11 @@
 }
 .Engineeringservices-img {
   width: 100%;
-  height: 510px;
+  height: auto;
+  max-height: 500px;
   object-fit: cover;
+  margin-top: 50px;
+  background-position: center;
 }
 .Engineeringservices-content {
   flex: 1; 
@@ -22,10 +25,7 @@
 .Engineeringservices-content p {
   color: #0F143B;
  text-align: justify;
-  margin: 0 0  10px;
-  margin-left: 150px;
-  margin-top: 15px;
-  margin-bottom: 20px;
+ margin: auto;
 }
 @media (max-width: 768px) {
   .Engineeringservices-content p {

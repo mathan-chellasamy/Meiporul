@@ -7,7 +7,7 @@ function Freshers() {
     return (
         <div>
 
-            <div className='container-fluid' style={{ paddingTop: "100px", backgroundColor: "#e0e1dd", minHeight: "120vh" }}>
+            <div className='container-fluid' style={{ paddingTop: "100px", minHeight: "120vh" }}>
                 <div className='row'>
                     <h1 className='text-center mb-4'>FRESHERS</h1>
                     <div className='col-12 col-md-10 col-lg-12 d-flex justify-content-center align-items-center flex-column '>
