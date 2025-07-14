@@ -28,7 +28,7 @@ import Scroll from './component/Scroll/Scroll';
 import Forgotpassword from './component/Forgotpassword/Forgotpassword';
 import Profile from './component/Profile/Profile';
 import Application from './component/Application/Application';
-import Freshers from './component/Freshers/freshers';
+import Freshers from './component/Freshers/Freshers';
 import WorkWomen from './component/WorkWomen/WorkWomen';
 import NonIt from './component/NonIt/NonIt';
 import CIVILservices from './component/CIVILservices/CIVILservices';
