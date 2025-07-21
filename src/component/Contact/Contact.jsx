@@ -54,43 +54,37 @@ function Contact() {
                                 <FontAwesomeIcon icon={faGlobe} className="icon m-3" style={{ height: "120px", color: "#02c39a" }} />
                                 <div className='card-body contact-webs'>
                                     <h4 className='card-title' >Website</h4>
-                                    <p>Discover our full range of services, product updates, and technical resources at our official website is your gateway to solutions, insights, and real-time support.
-                                        Access detailed documentation, explore innovations, and stay informed on latest developments. Designed for ease and clarity, our platform connects you to everything Meiporul Technologies offers.
-                                        Visit now and experience the future of digital transformation with us.</p>
-                                    <div  className='d-flex justify-content-center align-items-center m-3'>
-                                          <FontAwesomeIcon icon={faGlobe}/> <a href="www.meiporul.in"style={{color:"#0ca10cff"}}> Our website</a>
+                                    <p>Explore Meiporul Technologies’ official website for services, product updates, and technical resources. Access documentation, discover innovations, and stay ahead with real-time insights and support—all in one place.</p>
+                                    <div className='d-flex justify-content-center align-items-center m-3'>
+                                        {/* <FontAwesomeIcon icon={faGlobe} /> <a href="www.meiporul.in" style={{ color: "#0ca10cff" }}> Our website</a> */}
+                                     <button className='btn btn-success'><a href="www.meiporul.in" target="_blank" style={{color:"white",textDecoration:"none"}}>Visit our website</a></button>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                             <div className='col-12 col-md-4 col-lg-3'>
+                        <div className='col-12 col-md-4 col-lg-3'>
                             <div className='card  contact-postcards' style={{ height: "auto" }} >
                                 <FontAwesomeIcon icon={faLinkedin} className="icon m-3" style={{ height: "120px", color: "#0081a7" }} />
                                 <div className='card-body contact-webs'>
                                     <h4 className='card-title' >Linked in</h4>
-                                    <p>Innovation meets real-world impact.
-                                        We specialize in delivering scalable IT solutions, data-driven strategies, and intelligent infrastructure.
-                                        Our mission is to empower businesses through technology that transforms, connects, and grows.
-                                        Join us as we shape the future across industries through collaboration, insight, and excellence. Follow us for updates, career opportunities, and thought leadership in the digital space.
-                                        .</p>
-                                    <div  className='d-flex justify-content-center align-items-center m-3'>
-                                        <FontAwesomeIcon icon={faLink} /> <a href="https://www.linkedin.com/in/meiporul-technologies-227315374?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"style={{color:"#0ca10cff"}}>Linkedin</a>
+                                    <p>At Meiporul Technologies, we deliver scalable IT solutions and data-driven strategies that drive real-world impact. Join us in shaping the digital future through innovation, collaboration, and excellence. Follow us for insights, careers, and updates.
+                                    </p>
+                                    <div className='d-flex justify-content-center align-items-center m-3'>
+                                        {/* <FontAwesomeIcon icon={faLink} /> <a href="https://www.linkedin.com/in/meiporul-technologies-227315374?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" style={{ color: "#0ca10cff" ,fontSize:"15px"}}>Linkedin</a> */}
+                                    <button className='btn btn-success'><a href="https://www.linkedin.com/in/meiporul-technologies-227315374?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" style={{color:"white",textDecoration:"none"}}>Visit our Linkedin</a></button>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                          <div className='col-12 col-md-4 col-lg-3'>
+                        <div className='col-12 col-md-4 col-lg-3'>
                             <div className='card contact-postcards' style={{ height: "auto" }}>
                                 <FontAwesomeIcon icon={faLocationDot} className="icon m-3" style={{ height: "120px", color: "#669bbc" }} />
 
                                 <div className='card-body contact-webs'>
                                     <h4 className='card-title' >Location</h4>
                                     <p>
-                                        For official correspondence or scheduled visits, we welcome you to our registered office.
-                                        Our location serves as the central hub for operations, collaboration, and client engagement.
-                                        We’re committed to providing a professional, accessible, and welcoming environment.
-                                        Please contact us in advance for appointments or meetings at the office.</p>
-                                        <p className='mt-4' style={{color:"#008000",display:"inline-block"}}> <FontAwesomeIcon icon={faLocationDot} style={{color:"black"}}/>Visit us at: 73A, 87 North Street, Ayikudy, Tenkasi – 627852.</p>
+                                       For official visits or meetings, you're welcome at our registered office—our central hub for strategic operations, effective collaboration, and client engagement. Please contact us in advance to schedule appointments.</p>
+                                    <p className='mt-4' style={{ color: "#008000", display: "inline-block",fontSize:"15px"  }}> <FontAwesomeIcon icon={faLocationDot} style={{ color: "black" }} />Visit us at: 73A, 87 North Street, Ayikudy, Tenkasi – 627852.</p>
                                 </div>
                             </div>
                         </div>
@@ -99,18 +93,18 @@ function Contact() {
                                 <FontAwesomeIcon icon={faEnvelope} className="icon m-3" style={{ height: "120px", color: "#02c39a" }} />
                                 <div className='card-body contact-webs'>
                                     <h4 className='card-title' >Email us</h4>
-                                    <p>For official communication, business inquiries, technical assistance, or product details, please reach out to us via email. Our dedicated team is committed to providing timely and effective support tailored to your needs. To ensure prompt service, kindly include relevant information in your message. We value your partnership and strive to deliver clear and helpful responses.
-                                        Contact Meiporul Technologies today for expert guidance and reliable assistance.</p>
+                                    <p>For business inquiries, technical support, or product details, email us with relevant information for prompt assistance. Meiporul Technologies is committed to delivering timely, clear, and reliable support tailored to your needs.</p>
                                     <div className='d-flex justify-content-center align-items-center m-3'>
-                                        <FontAwesomeIcon icon={faEnvelope} />  <a href="mailto:techmeiporul@gmail.com"style={{color:"#0ca10cff"}}> techmeiporul@gmail.com</a>
+                                        {/* <FontAwesomeIcon icon={faEnvelope} />  <a href="mailto:techmeiporul@gmail.com" style={{ color: "#0ca10cff",fontSize:"15px" }}> techmeiporul@gmail.com</a> */}
+                                        <button className='btn btn-success'><a href="mailto:techmeiporul@gmail.com" style={{color:"white",textDecoration:"none"}}>Send us mail</a></button>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                        
-                        
-                        
-                        
+
+
+
+
                     </div>
                 </div>
             </div><br /><br />

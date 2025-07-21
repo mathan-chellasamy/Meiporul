@@ -18,7 +18,8 @@
 .Webdesigning-content h3 {
   text-align: center;
   margin: 0 0 10px;
-  color: #475847;
+  /* color: #475847; */
+  color: #ffffff;
 }
 .Webdesigning-content p {
   color: #0F143B;
@@ -42,4 +43,13 @@
     margin-right: 10px;
     font-size: 14px;
   }
+}
+.web-mains{
+    font-family: "Marcellus",serif;
+  font-size: 30px;
+  font-style: italic;
+}
+.web-subhead{
+    font-family: "Inter",sans-serif;
+  font-weight: bold;
 }

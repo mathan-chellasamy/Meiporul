@@ -3,7 +3,7 @@ import '../../styles/LoginStyle/Login.css'
 import { Link } from 'react-router-dom';
 import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
-import Signupback from '../../assets/LoginSignup.jpg';
+// import Signupback from '../../assets/LoginSignup.jpg';
 function Signup() {
   const [username, setusername] = useState('')
   const [full_name, setfull_name] = useState('')
@@ -82,14 +82,7 @@ function Signup() {
 
   }
   return (
-    <div    style={{
-                
-                backgroundImage: `url(${Signupback})`,
-                backgroundAttachment: "fixed",
-                backgroundRepeat: "no-repeat",
-                backgroundSize: "cover",
-                height:"100vh",
-            }} className='Login-background'>
+    <div    >
       <div className='d-flex justify-content-center align-items-center' style={{ height: "90vh", paddingTop: "150px" }}>
         <form className='login-forms  rounded' onSubmit={handleSignup}>
           <div className=' text-center'>

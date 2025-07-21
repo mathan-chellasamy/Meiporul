@@ -18,7 +18,7 @@
 .Networksolutions-content h3 {
   text-align: center;
   margin: 0 0 10px;
-  color: #475847;
+  color: white;
 }
 .Networksolutions-content p {
   color: #0F143B;
@@ -48,4 +48,13 @@
    .Networksolutions-content p{
     margin: auto;
    }
+}
+.network-mains{
+  font-size: 30px;
+  font-family: "Marcellus",serif;
+  font-style: italic;
+}
+.network-subhead{
+  font-weight: bold;
+  font-family: "Inter",sans-serif;
 }

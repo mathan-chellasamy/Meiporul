@@ -10,7 +10,7 @@
   height: auto;
   max-height: 500px;
   object-fit: cover;
-  margin-top: 50px;
+  /* margin-top: 50px; */
   background-position: center;
 }
 
@@ -52,4 +52,13 @@
     margin: 10px;
     font-size: 14px;
   }
+}
+.civilservice-mains{
+  font-size: 30px;
+  font-family: "Marcellus",serif;
+  font-style: italic;
+}
+.civilservice-subhead{
+  font-family: "Inter",sans-serif;
+  font-weight: bold;
 }

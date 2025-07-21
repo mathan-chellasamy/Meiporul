@@ -18,7 +18,7 @@
 .Testingsolutions-content h3 {
   text-align: center;
   margin: 0 0 10px;
-  color: #475847;
+ color: #ffffff;
 }
 .Testingsolutions-content p {
   color: #0F143B;
@@ -42,4 +42,13 @@
     margin-right: 10px;
     font-size: 14px;
   }
+}
+.test-mains{
+    font-family: "Marcellus",serif;
+  font-size: 30px;
+  font-style: italic;
+}
+.test-subhead{
+    font-family: "Inter",sans-serif;
+  font-weight: bold;
 }
