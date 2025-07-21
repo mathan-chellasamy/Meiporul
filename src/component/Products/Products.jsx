@@ -59,7 +59,7 @@ function Products() {
           </div>
           <div className='product-detail'>
             <h3 className='product-title'id="digitaltwin"> Digital Twin </h3>
-            <p><span>Digital Twin</span> is an AI-powered tool that predicts exam questions and generates accurate answers instantly. Upload your syllabus, choose your subject, and let the platform do the rest. Download ready-made question papers and answers in seconds. Perfect for students, educators, and institutions to save time and boost preparation. Sign up now to simplify your exam workflow with one smart solution.
+            <p><span>Digital Twin</span> Meiporul empowers mechanical industries with Digital Twin Technology, combining IoT and AI for real-time equipment monitoring, predictive maintenance, and process optimization. Our solutions reduce downtime, enhance efficiency, and support sustainability by minimizing waste and energy use. Meiporul drives smart, data-driven decisions for cost-effective, future-ready industrial operations.
             </p>
           </div>
         </div>

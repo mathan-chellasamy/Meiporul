@@ -18,7 +18,8 @@
 .Softwaresolutions-content h3 {
   text-align: center;
   margin: 0 0 10px;
-  color: #475847;
+  /* color: #475847; */
+  color: #ffffff;
 }
 .Softwaresolutions-content p {
   color: #0F143B;
@@ -43,4 +44,13 @@
     margin-right: 10px;
     font-size: 14px;
   }
+}
+.software-mains{
+  font-family: "Marcellus",serif;
+  font-size: 30px;
+  font-style: italic;
+}
+.software-subhead{
+  font-family: "Inter",sans-serif;
+  font-weight: bold;
 }

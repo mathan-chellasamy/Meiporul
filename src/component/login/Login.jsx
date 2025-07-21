@@ -5,7 +5,7 @@ import '../../styles/LoginStyle/Login.css'
 import { Link } from 'react-router-dom';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../Context/Context';
-import loginBackground from '../../assets/LoginSignup.jpg';
+// import loginBackground from '../../assets/LoginSignup.jpg';
 function Login() {
     const [email, setemail] = useState('');
     const [password, setpassword] = useState('');
@@ -56,17 +56,11 @@ function Login() {
 
 
     return (
-        <div style={{
-            paddingTop: "80px",
-            backgroundImage: `url(${loginBackground})`,
-            backgroundAttachment: "fixed",
-            backgroundRepeat: "no-repeat",
-            backgroundSize: "cover",
-            height:"100vh",
-        }} className='Login-background'>
+        <div >
 
             <div className='d-flex justify-content-center align-items-center' style={{ height: "80vh" }} >
-                <form className='login-forms d-flex   flex-column rounded' style={{ height: "400px", width: "450px" }} onSubmit={handleSubmit}>
+                <form className='login-forms d-flex   flex-column rounded' style={{ height: "auto", width: "450px" }} onSubmit={handleSubmit}>
+                    <h3>Log In</h3>
                     <div className=''>
                         <label className='form-label login-label' value={email} htmlFor='email'>Email</label>
                         <input type='email' onChange={(e) => setemail(e.target.value)} id='email' value={email} className='form-control' placeholder='Enter your email' required />
@@ -94,10 +88,10 @@ function Login() {
 
                     </div>
                     <div>
-                        Don't have an account <Link to="/Signup" className='login-label'>Create New</Link>
+                        Don't have an account <Link to="/Signup" className='login-label' style={{textDecoration:"none"}}>Create New</Link>
 
                     </div>
-                    <div><Link to="/forgotpassword" className='login-label'>Forgot Password?</Link></div>
+                    <div><Link to="/forgotpassword" className='login-label'style={{textDecoration:"none"}}>Forgot Password?</Link></div>
                 </form>
                 {Modalmodel && (
                     <div className="modal fade show d-block" tabIndex="-1" style={{ backgroundColor: 'rgba(0,0,0,0.5)' }}>

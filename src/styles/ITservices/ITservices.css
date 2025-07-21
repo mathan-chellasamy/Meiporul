@@ -10,7 +10,7 @@
   height: auto;
   max-height: 500px;
   object-fit: cover;
-  margin-top: 50px;
+  /* margin-top: 50px; */
   background-position: center;
 }
 
@@ -50,4 +50,13 @@
   .ITservices-content p {
     margin: auto;
   }
+}
+.Itservice-mains{
+  font-family: "Marcellus",serif;
+  font-size: 30px;
+  font-style: italic;
+}
+.itservice-subhead{
+  font-family: "Inter",sans-serif;
+  font-weight: bold;
 }

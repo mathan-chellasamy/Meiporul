@@ -55,7 +55,7 @@ function Positions() {
         </div> */}
         <div className='d-flex justify-content-center align-items-center flex-column card m-3 p-5' style={{ backgroundColor:'#198754', fontSize: "20px" }}>
           <p className="text-center drop-resume" style={{ color: "#ffffff" }}>Drop Your Resume here</p>
-           <a href="mailto:techmeiporul@gmail.com"style={{color:"#ffffff"}}><FontAwesomeIcon icon={faEnvelope} />  techmeiporul@gmail.com</a>
+           <a href="mailto:techmeiporul@gmail.com"style={{color:"#ffffff",textDecoration:"none"}}><FontAwesomeIcon icon={faEnvelope} />  techmeiporul@gmail.com</a>
         </div>
       </div>
       {/*Mobile responsive*/}

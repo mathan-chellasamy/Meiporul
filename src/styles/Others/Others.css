@@ -8,9 +8,9 @@
 .others-img {
    width: 100%;
   height: auto;
-  max-height: 500px;
+  max-height: 560px;
   object-fit: cover;
-  margin-top: 50px;
+  /* margin-top: 50px; */
   background-position: center;
 
 }
@@ -30,10 +30,8 @@
 .Others-content p {
   color: #0F143B;
   text-align: justify;
-  margin: 0 0 10px;
-  margin-left: 150px;
-  margin-top: 15px;
-  margin-bottom: 20px;
+  margin: auto;
+
 }
 
 .Others-content ul li {
@@ -68,4 +66,13 @@
     margin-right: 20px;
     text-align: justify;
   }
+}
+.others-mains{
+  font-family: "Marcellus",serif;
+  font-size: 30px;
+  font-style: italic;
+}
+.others-subhead{
+  font-family: "Inter",sans-serif;
+  font-weight: bold;
 }

@@ -21,7 +21,7 @@ function Footer() {
             </ul>
           </div>
           <div>
-            <h4><Link to="/services" style={{ color: "#3be73b" }}>SERVICES</Link></h4>
+            <h4><Link to="/services" style={{ color: "#3be73b",textDecoration:"none" }}>SERVICES</Link></h4>
             <ul>
               <li><Link to="/Itservice">IT Services</Link></li>
               <li><Link to="/civilservice">CIVIL Services</Link></li>
@@ -31,11 +31,11 @@ function Footer() {
             </ul>
           </div>
           <div>
-            <h4><Link to="/solutions" style={{ color: "#3be73b" }}>SOLUTIONS</Link></h4>
+            <h4><Link to="/solutions" style={{ color: "#3be73b",textDecoration:"none" }}>SOLUTIONS</Link></h4>
             <ul>
-              <li><Link to="/networksolution" >Network Solutions</Link></li>
-              <li><Link to="/softwaresolution">Software Solutions</Link></li>
-              <li><Link to="/testingsolution">Testing Solutions</Link></li>
+              <li><Link to="/networksolution" >Network Solution</Link></li>
+              <li><Link to="/softwaresolution">Software Solution</Link></li>
+              <li><Link to="/testingsolution">Testing Solution</Link></li>
               <li><Link to="/webdesign">Web Designing</Link></li>
               <li><Link to="/Domainregister">Domain Registration</Link></li>
             </ul>

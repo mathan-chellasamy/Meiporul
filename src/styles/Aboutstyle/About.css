@@ -15,7 +15,7 @@
     height: auto;
     max-height: 500px;
     object-fit: cover;
-    margin-top: 50px;
+    /* margin-top: 50px; */
     background-position: center;
 }
 
